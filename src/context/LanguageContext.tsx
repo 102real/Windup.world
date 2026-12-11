@@ -19,7 +19,6 @@ interface TranslationData {
         taglineSub: string;
         intro: string;
         scroll: string;
-        status: string;
     };
     studio: {
         label: string;
@@ -30,9 +29,11 @@ interface TranslationData {
     games: {
         label: string;
         wishlist: string;
+        play: string;
         onSteam: string;
         gallery: string;
-        release: string;
+        released: string;
+        upcoming: string;
         items: Record<GameKey, {
             tagline: string;
             description: string;
@@ -64,7 +65,6 @@ const translations: Record<Language, TranslationData> = {
             taglineSub: '작은 회전',
             intro: '작은 아이디어와 이야기로 새로운 경험을 만듭니다.',
             scroll: 'Scroll',
-            status: '출시 예정',
         },
         studio: {
             label: 'Studio',
@@ -78,9 +78,11 @@ const translations: Record<Language, TranslationData> = {
         games: {
             label: 'Games',
             wishlist: 'Steam 위시리스트',
+            play: 'Steam에서 플레이',
             onSteam: 'Steam에서 만나요',
             gallery: '스크린샷',
-            release: 'Release',
+            released: '출시',
+            upcoming: '출시 예정',
             items: {
                 bob: {
                     tagline: '인턴의 첫 출근, 창고에서 시작된다',
@@ -90,7 +92,7 @@ const translations: Record<Language, TranslationData> = {
                 omg: {
                     tagline: '쓰레기도, 동료도, 당신도 끌려간다',
                     description: '우주 청소부 면허 시험에 합격하려면 3~4인이 한 조가 되어야 합니다.\n중력탄으로 바닥, 벽, 천장 어디에든 중력장을 만들고 쓰레기가 흘러갈 길을 설계하세요.\n단, 중력장은 쓰레기만 골라 당기지 않습니다.',
-                    release: '2027 Q1',
+                    release: '2027',
                 },
             },
         },
@@ -122,7 +124,6 @@ const translations: Record<Language, TranslationData> = {
             taglineSub: 'that moves the world',
             intro: 'We craft new experiences from small ideas and stories.',
             scroll: 'Scroll',
-            status: 'Launching',
         },
         studio: {
             label: 'Studio',
@@ -136,9 +137,11 @@ const translations: Record<Language, TranslationData> = {
         games: {
             label: 'Games',
             wishlist: 'Wishlist on Steam',
+            play: 'Play on Steam',
             onSteam: 'Now on Steam',
             gallery: 'Screenshots',
-            release: 'Release',
+            released: 'Released',
+            upcoming: 'Coming',
             items: {
                 bob: {
                     tagline: 'An intern’s first day starts in the warehouse',
@@ -148,7 +151,7 @@ const translations: Record<Language, TranslationData> = {
                 omg: {
                     tagline: 'Junk, teammates, and you — everything gets pulled in',
                     description: 'To pass the space janitor license exam, you need a crew of 3–4.\nFire gravity shots to create gravity fields on floors, walls, or ceilings, and design the path the junk will flow.\nJust remember: gravity doesn’t pick favorites.',
-                    release: 'Q1 2027',
+                    release: '2027',
                 },
             },
         },

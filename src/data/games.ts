@@ -5,6 +5,7 @@ export type Game = {
   name: string;
   steamUrl: string;
   keyArt: string;
+  released: boolean;
   shots: string[];
   tags: string[];
 };
@@ -18,6 +19,7 @@ export const games: Game[] = [
     key: 'bob',
     name: 'BOB LOGISTICS',
     keyArt: '/games/bob-key.webp',
+    released: true,
     steamUrl: 'https://store.steampowered.com/app/5009390/BOB_LOGISTICS/',
     shots: [
       'd690f5751f142483be426f7eb89116f03dd2c97f',
@@ -33,6 +35,7 @@ export const games: Game[] = [
     key: 'omg',
     name: 'OMG: Oh My Gravity',
     keyArt: '/games/omg-key.webp',
+    released: false,
     steamUrl: 'https://store.steampowered.com/app/4630920/OMG_Oh_My_Gravity/',
     shots: [
       '550935f95b7f93d47a0d8fdfb884199cc4336180',

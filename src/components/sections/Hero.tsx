@@ -27,7 +27,7 @@ export default function Hero() {
           <span className="meta text-foreground">{featured.name}</span>
           <span className="h-3 w-px bg-white/20" />
           <span className="text-xs font-medium text-secondary">
-            {t.hero.status} · <span className="font-mono tracking-wider">{t.games.items[featured.key].release}</span>
+            {featured.released ? t.games.released : t.games.upcoming} · <span className="font-mono tracking-wider">{t.games.items[featured.key].release}</span>
           </span>
           <span className="text-tertiary transition-transform group-hover:translate-x-0.5">→</span>
         </a>

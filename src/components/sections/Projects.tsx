@@ -84,7 +84,7 @@ export default function Projects() {
                     <div className="absolute left-4 right-4 top-4 flex justify-between">
                       <span className="pill meta bg-black/30 px-3 py-1.5 text-foreground">/{String(index + 1).padStart(2, '0')}</span>
                       <span className="pill meta bg-black/30 px-3 py-1.5 text-foreground">
-                        {t.games.release} · {item.release}
+                        {game.released ? t.games.released : t.games.upcoming} · {item.release}
                       </span>
                     </div>
                   </a>
@@ -113,7 +113,7 @@ export default function Projects() {
                         className="inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-3 text-sm font-bold text-background transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_40px_-8px_rgba(255,255,255,0.45)]"
                       >
                         <SteamLogo />
-                        {t.games.wishlist}
+                        {game.released ? t.games.play : t.games.wishlist}
                         <span aria-hidden="true">↗</span>
                       </a>
                     </div>
