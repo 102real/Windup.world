@@ -5,7 +5,7 @@ import React, { createContext, useContext, useState, ReactNode } from 'react';
 type Language = 'ko' | 'en';
 
 export type GameKey = 'bob' | 'omg';
-export type HistoryKey = 'devcamp' | 'aiGrant' | 'makers';
+export type HistoryKey = 'showcase' | 'devcamp' | 'aiGrant' | 'makers';
 
 interface TranslationData {
     header: {
@@ -97,7 +97,8 @@ const translations: Record<Language, TranslationData> = {
         history: {
             label: 'History',
             items: {
-                devcamp: '코리아 인디게임 데브캠프(개인) 3단계 진출',
+                showcase: '2026 코리아 인디게임 쇼케이스 독창성 만렙상 수상',
+                devcamp: '코리아 인디게임 데브캠프(개인) 파이널 최종 선정',
                 aiGrant: '게임제작환경 인공지능 전환 지원사업 선정',
                 makers: '미니게임 메이커스 챌린지 최우수상 수상',
             },
@@ -154,7 +155,8 @@ const translations: Record<Language, TranslationData> = {
         history: {
             label: 'History',
             items: {
-                devcamp: 'Advanced to Stage 3 of Korea Indie Game Dev Camp (Individual)',
+                showcase: 'Max-Level Originality Award, Korea Indie Game Showcase 2026',
+                devcamp: 'Finalist, Korea Indie Game Dev Camp (Individual)',
                 aiGrant: 'Selected for the Game Production AI Transformation Support Program',
                 makers: 'Grand Prize, Mini Game Makers Challenge',
             },

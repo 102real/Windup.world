@@ -11,6 +11,7 @@ const milestones: { year: string; key: HistoryKey; category: string }[] = [
   { year: '2026', key: 'devcamp', category: 'Program' },
   { year: '2026', key: 'aiGrant', category: 'Grant' },
   { year: '2026', key: 'makers', category: 'Award' },
+  { year: '2026', key: 'showcase', category: 'Award' },
 ];
 
 export default function History() {
