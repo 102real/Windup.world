@@ -1,10 +1,13 @@
-# VisionDeck 영상 파일
+# VisionDeck 영상
 
-아래 파일명으로 MP4 영상을 이 폴더에 넣으면 각 게임의 영상 슬라이드에서 자동으로 불러옵니다.
+기업소개서의 영상 슬라이드는 모두 YouTube 임베드(`<iframe class="youtube-player">`)를 씁니다. 로컬 MP4는 쓰지 않습니다.
 
-- `climb.mp4`
-- `omg.mp4`
-- `heart-stamp.mp4`
-- `showhand.mp4`
+| 슬라이드 | YouTube ID |
+|---|---|
+| BOB LOGISTICS | `zjAO7nhO3EY` |
+| KEY DEPARTMENT 트레일러 | `rj4APaA5Ugo` |
+| PAN, PLEASE! | `24gQ3UxWS3E` |
+| PALETTIA | `2mGAF3gXFSU` |
+| OMG: Oh My Gravity | `SCreNRjhbbI` |
 
-권장 규격은 16:9 화면비, H.264 MP4, 1080p이며 영상당 60–90초를 권장합니다. 네 영상의 전체 재생 시간은 5–6분 이내를 기준으로 합니다.
+영상을 바꾸려면 `index.html`에서 해당 슬라이드의 `src="https://www.youtube.com/embed/<ID>"`를 고치면 됩니다.

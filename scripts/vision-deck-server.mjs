@@ -33,7 +33,11 @@ const server = createServer(async (request, response) => {
   try {
     const requestUrl = new URL(request.url || "/", deckUrl);
     let pathname = decodeURIComponent(requestUrl.pathname);
-    if (pathname === "/") pathname = "/VisionDeck/";
+    if (pathname === "/" || pathname === "/VisionDeck") {
+      // redirect so the deck's relative asset paths (assets/...) resolve under /VisionDeck/
+      response.writeHead(302, { Location: "/VisionDeck/" }).end();
+      return;
+    }
     if (pathname.endsWith("/")) pathname += "index.html";
 
     const filePath = normalize(join(publicRoot, pathname));

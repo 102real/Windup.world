@@ -6,6 +6,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
       "port": 3000
+    },
+    {
+      "name": "visiondeck",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/vision-deck-server.mjs"],
+      "port": 43173
     }
   ]
 }
