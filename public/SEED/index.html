@@ -42,7 +42,6 @@
     .dark { background: var(--visor); color: #eaf4f2; --soft: #b3c6c6; --line: rgba(255,255,255,.2); }
     .page { position: absolute; right: calc(var(--u) * 2.4); bottom: calc(var(--u) * 1.6); z-index: 5; font-family: var(--num); font-size: calc(var(--u) * 1.05); font-weight: 600; color: var(--soft); }
     .title { font-size: calc(var(--u) * 3.3); font-weight: 800; line-height: 1.24; letter-spacing: -.035em; text-wrap: balance; }
-    .lead { margin-top: calc(var(--u) * 1.2); max-width: calc(var(--u) * 62); color: var(--soft); font-size: calc(var(--u) * 1.5); line-height: 1.6; }
     .fill { flex: 1; min-height: 0; }
 
     /* 007의 대사: 얼굴 화면을 닮은 말풍선. 미라는 말하지 않으므로 대사는 언제나 상대의 것이다. */
@@ -61,17 +60,6 @@
     .cover-meta { position: absolute; right: calc(var(--u) * 5); bottom: calc(var(--u) * 5); text-align: right; font-size: calc(var(--u) * 1.35); color: var(--soft); line-height: 1.6; }
     .cover-meta b { color: var(--ink); }
 
-    /* ---------- 두 주인공 ---------- */
-    .cast { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: calc(var(--u) * 1); gap: calc(var(--u) * 3); }
-    .person { position: relative; display: flex; flex-direction: column; min-height: 0; }
-    .person figure { flex: 1; min-height: 0; display: flex; justify-content: center; align-items: flex-end; }
-    .person img { height: 100%; }
-    .person.robot figure { flex-direction: column; align-items: center; gap: calc(var(--u) * 1.6); }
-    .person.robot img { height: 56%; }
-    .person h3 { margin-top: calc(var(--u) * .6); font-size: calc(var(--u) * 2.2); font-weight: 800; }
-    .person h3 small { margin-left: calc(var(--u) * .7); font-size: calc(var(--u) * 1.3); font-weight: 600; color: var(--soft); }
-    .person p { margin-top: calc(var(--u) * .4); font-size: calc(var(--u) * 1.4); line-height: 1.6; color: var(--soft); }
-
     /* ---------- 214 비교 ---------- */
     .versus { width: 100%; margin-top: calc(var(--u) * 2.6); border-collapse: collapse; table-layout: fixed; font-size: calc(var(--u) * 1.6); line-height: 1.5; text-align: left; }
     .versus th, .versus td { padding: calc(var(--u) * 1.5) calc(var(--u) * 1.4); border-bottom: 1px solid var(--line); vertical-align: middle; }
@@ -80,39 +68,6 @@
     .versus tr > :first-child { padding-left: 0; }
     .versus td.mine { font-weight: 700; }
     .versus .mine { background: var(--sheet-hi); }
-    .turn { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 3); margin-top: auto; }
-    .turn p { font-size: calc(var(--u) * 1.4); line-height: 1.6; color: var(--soft); }
-    .turn b { display: block; font-size: calc(var(--u) * 1.65); color: var(--ink); }
-    .dark .turn b { color: #fff; }
-
-    /* ---------- 화면 구성 ---------- */
-    .screen { display: grid; grid-template-columns: 2fr 1fr; gap: calc(var(--u) * .35); height: calc(var(--u) * 27); margin-top: calc(var(--u) * 1.8); border-radius: calc(var(--u) * 1); overflow: hidden; background: var(--visor); }
-    .screen > div { position: relative; overflow: hidden; background: url(assets/nival.jpg) no-repeat; }
-    .screen .l { background-size: 118%; background-position: 78% 30%; }
-    .screen .r { background-size: 330%; background-position: 24% 96%; }
-    .screen img { position: absolute; left: 50%; transform: translateX(-50%); }
-    .screen .l img { height: 76%; top: 14%; transform: translateX(-50%) rotate(-5deg); }
-    .screen .r img { height: 66%; bottom: 3%; }
-    .screen span { position: absolute; left: calc(var(--u) * 1.1); top: calc(var(--u) * 1); padding: calc(var(--u) * .3) calc(var(--u) * .9); border-radius: calc(var(--u) * .6); background: var(--visor); color: #fff; font-size: calc(var(--u) * 1.2); font-weight: 700; }
-    .loop { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 2.2); margin-top: auto; }
-    .loop li { position: relative; padding-top: calc(var(--u) * .9); border-top: calc(var(--u) * .3) solid var(--orange); font-size: calc(var(--u) * 1.28); line-height: 1.5; color: var(--soft); }
-    .loop b { display: block; font-size: calc(var(--u) * 1.65); color: var(--ink); }
-
-    /* ---------- 말 ---------- */
-    .words { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 1.2); margin-top: calc(var(--u) * 2.6); }
-    .words li { padding: calc(var(--u) * 2.2) calc(var(--u) * 1.8); border-radius: calc(var(--u) * 1.4); background: var(--sheet-hi); font-size: calc(var(--u) * 1.3); line-height: 1.5; color: var(--soft); }
-    .words b { display: block; margin-bottom: calc(var(--u) * .6); font-size: calc(var(--u) * 2.3); line-height: 1.3; color: var(--ink); }
-    .words .call { background: var(--visor); color: #c4d6d5; }
-    .words .call b { color: var(--mint); }
-
-    /* ---------- 분량 ---------- */
-    .chap { display: grid; gap: calc(var(--u) * 1.3); margin-top: calc(var(--u) * 2); }
-    .chap li { display: grid; grid-template-columns: calc(var(--u) * 19) 1fr calc(var(--u) * 30); align-items: center; gap: calc(var(--u) * 1.6); font-size: calc(var(--u) * 1.4); }
-    .chap b { font-weight: 700; }
-    .chap .bar { display: flex; align-items: center; gap: calc(var(--u) * .7); font-family: var(--num); font-weight: 700; font-size: calc(var(--u) * 1.4); }
-    .chap .bar::before { content: ""; width: calc(var(--m) * var(--u) * .29); height: calc(var(--u) * 1.9); border-radius: 0 calc(var(--u) * .35) calc(var(--u) * .35) 0; background: var(--teal); }
-    .chap .hot .bar::before { background: var(--orange); }
-    .chap span:last-child { color: var(--soft); }
 
     /* ---------- 마무리 ---------- */
     .last { position: absolute; inset: 0; }
@@ -126,8 +81,6 @@
     .part.play-tag { background: var(--orange); color: var(--ink); }
     .part.world-tag { background: var(--teal); }
     .part.story-tag { background: #1d5fd6; }
-    .fine { margin-top: calc(var(--u) * .8); font-size: calc(var(--u) * 1); color: var(--soft); }
-    .turn.two { grid-template-columns: 1fr 1fr; }
 
     /* ---------- 핵심 재미 ---------- */
     .fun { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(var(--u) * 2.4); margin-top: calc(var(--u) * 2.4); }
@@ -138,9 +91,6 @@
     .fun h3 { margin-top: calc(var(--u) * 1.5); font-size: calc(var(--u) * 2.1); font-weight: 800; }
     .fun p { margin-top: calc(var(--u) * .5); font-size: calc(var(--u) * 1.4); line-height: 1.6; color: var(--soft); }
 
-    /* ---------- 플레이 예시 ---------- */
-    .swing { width: 100%; height: auto; margin-top: calc(var(--u) * 1.8); font-family: var(--sans); }
-
     /* ---------- 행성별 플레이 ---------- */
     .acts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: calc(var(--u) * 1.6); margin-top: calc(var(--u) * 2.2); }
     .acts img { width: 100%; height: calc(var(--u) * 17.5); object-fit: cover; border-radius: calc(var(--u) * 1.2); }
@@ -148,15 +98,6 @@
     .acts p { margin-top: calc(var(--u) * .4); font-size: calc(var(--u) * 1.32); line-height: 1.55; color: var(--soft); }
     .acts small { display: block; margin-top: calc(var(--u) * .5); font-size: calc(var(--u) * 1.1); font-weight: 700; color: var(--teal); }
     .note b { color: var(--ink); }
-
-    /* ---------- 세계관 ---------- */
-    .world { display: grid; grid-template-columns: calc(var(--u) * 44) 1fr; gap: calc(var(--u) * 3.6); align-items: stretch; margin-top: calc(var(--u) * 2.2); }
-    .world img { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 24% 100%; border-radius: calc(var(--u) * 1.6); }
-    .world dl { display: flex; flex-direction: column; justify-content: space-between; }
-    .world dt { font-size: calc(var(--u) * 1.3); font-weight: 800; color: var(--teal); }
-    .world dd { margin-top: calc(var(--u) * .2); font-size: calc(var(--u) * 1.6); font-weight: 600; line-height: 1.5; }
-    .world .hot { padding: calc(var(--u) * 1.2) calc(var(--u) * 1.5); border-radius: calc(var(--u) * 1.2); background: var(--visor); color: #fff; }
-    .world .hot dt { color: var(--mint); }
 
     /* ---------- 스토리 장면: 그림은 자르지 않고, 옆에 일어난 일을, 아래에 실제 대사를 둔다 ---------- */
     .inner.scene { display: grid; grid-template-columns: calc(var(--u) * 63) 1fr; grid-template-rows: calc(var(--u) * 42) 1fr; padding: 0; }
@@ -177,6 +118,61 @@
     .sum img { width: 100%; height: calc(var(--u) * 14); object-fit: cover; border-radius: calc(var(--u) * 1.1); }
     .sum h3 { margin-top: calc(var(--u) * 1.2); font-size: calc(var(--u) * 1.75); font-weight: 800; }
     .sum p { margin-top: calc(var(--u) * .5); font-size: calc(var(--u) * 1.36); line-height: 1.62; color: var(--soft); }
+    /* ---------- 주인공 ---------- */
+    .cover-copy p { margin-top: calc(var(--u) * .9); font-size: calc(var(--u) * 1.4); font-weight: 600; color: var(--soft); }
+    .duo { display: grid; grid-template-columns: calc(var(--u) * 51) 1fr; grid-template-rows: 1fr 1fr; column-gap: calc(var(--u) * 3); margin-top: calc(var(--u) * 2); }
+    .duo > img { grid-row: 1 / 3; width: 100%; height: calc(var(--u) * 34); object-fit: cover; border-radius: calc(var(--u) * 1.4); }
+    .duo > div { align-self: center; }
+    .duo h3 { font-size: calc(var(--u) * 2.4); font-weight: 800; }
+    .duo small { margin-left: calc(var(--u) * .7); font-size: calc(var(--u) * 1.35); font-weight: 600; color: var(--soft); }
+    .duo p { margin-top: calc(var(--u) * .9); font-size: calc(var(--u) * 1.65); line-height: 1.65; }
+
+    /* ---------- 대사가 없는 장면: 그림을 위아래로 꽉 채운다 ---------- */
+    .scene.tall { grid-template-columns: calc(var(--u) * 68) 1fr; grid-template-rows: 100%; }
+    .scene.tall .tell { grid-row: 1; padding-left: calc(var(--u) * 3); padding-right: calc(var(--u) * 2.8); }
+    .scene.tall h2 { font-size: calc(var(--u) * 2.45); }
+    .scene.tall .tell p { font-size: calc(var(--u) * 1.62); }
+    .scene.tall .tell .act { color: var(--soft); }
+
+    /* ---------- 이어지는 두 장면을 한 장에 ---------- */
+    .inner.pair { display: grid; grid-template-columns: 1fr 1fr; padding: 0; }
+    .pair article { position: relative; display: flex; flex-direction: column; min-width: 0; }
+    .pair article + article { border-left: calc(var(--u) * .35) solid var(--sheet-hi); }
+    .pair figure { position: relative; height: calc(var(--u) * 27.5); }
+    .pair img { width: 100%; height: 100%; object-fit: cover; }
+    .pair .say { position: absolute; left: calc(var(--u) * 2.6); bottom: calc(var(--u) * -1.4); font-size: calc(var(--u) * 1.5); }
+    .pair .tell { flex: 1; display: flex; flex-direction: column; padding: calc(var(--u) * 2.7) calc(var(--u) * 3) calc(var(--u) * 3); }
+    .pair .where { font-size: calc(var(--u) * 1.15); font-weight: 700; color: var(--soft); }
+    .pair h2 { margin-top: calc(var(--u) * .3); font-size: calc(var(--u) * 2.1); font-weight: 800; line-height: 1.3; letter-spacing: -.035em; }
+    .pair .tell p:not(.where) { margin-top: calc(var(--u) * .7); font-size: calc(var(--u) * 1.42); line-height: 1.6; }
+    .pair .tell .now { margin-top: auto !important; font-weight: 700; }
+
+    /* ---------- 세계관 ---------- */
+    .rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 3); margin-top: calc(var(--u) * 1.6); }
+    .rules dt { font-size: calc(var(--u) * 1.25); font-weight: 800; color: var(--teal); }
+    .rules dd { margin-top: calc(var(--u) * .2); font-size: calc(var(--u) * 1.45); line-height: 1.55; }
+
+    /* ---------- 플레이 화면 ---------- */
+    .screen { display: grid; grid-template-columns: 2fr 1fr; gap: calc(var(--u) * .4); height: calc(var(--u) * 27); margin-top: calc(var(--u) * 1.8); border-radius: calc(var(--u) * 1); overflow: hidden; background: var(--visor); }
+    .screen > div { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+    .screen img { width: 100%; height: 100%; object-fit: cover; }
+    .screen span { position: absolute; left: calc(var(--u) * 1.1); top: calc(var(--u) * 1); padding: calc(var(--u) * .3) calc(var(--u) * .9); border-radius: calc(var(--u) * .6); background: var(--visor); color: #fff; font-size: calc(var(--u) * 1.25); font-weight: 700; }
+    .screen .mock { top: auto; bottom: calc(var(--u) * 1); font-size: calc(var(--u) * 1.05); font-weight: 500; }
+    .screen .say { position: absolute; left: calc(var(--u) * 1.2); bottom: calc(var(--u) * 1.2); }
+    .screen .say::before { display: none; }
+    .loop { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 2.2); margin-top: auto; }
+    .loop li { font-size: calc(var(--u) * 1.4); line-height: 1.55; color: var(--soft); }
+    .loop b { display: block; font-size: calc(var(--u) * 1.75); color: var(--ink); }
+
+    /* ---------- 말과 기억 ---------- */
+    .hear { display: grid; grid-template-columns: calc(var(--u) * 34) 1fr; gap: calc(var(--u) * 4.5); margin-top: calc(var(--u) * 2.4); }
+    .hear h3 { font-size: calc(var(--u) * 1.75); font-weight: 800; }
+    .words { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 1.1); margin-top: calc(var(--u) * 1.4); }
+    .words li { padding: calc(var(--u) * 1.6) calc(var(--u) * 1.5); border-radius: calc(var(--u) * 1.2); background: var(--sheet-hi); font-size: calc(var(--u) * 1.3); line-height: 1.5; color: var(--soft); }
+    .words b { display: block; font-size: calc(var(--u) * 2.2); line-height: 1.4; color: var(--ink); }
+    .words .call { background: var(--visor); color: #c4d6d5; }
+    .words .call b { color: var(--mint); }
+    .hear .versus { margin-top: calc(var(--u) * .4); font-size: calc(var(--u) * 1.45); }
     /* ---------- 챕터 이동 ---------- */
     .deck-nav { position: fixed; right: 10px; top: 50%; z-index: 20; height: 240px; display: flex; flex-direction: column; gap: 5px; transform: translateY(-50%); }
     .deck-nav button { position: relative; width: 7px; min-height: 16px; flex: var(--weight, 1) 1 0; overflow: hidden; border: 0; border-radius: 6px; padding: 0; background: rgba(20,38,43,.2); cursor: pointer; }
@@ -184,7 +180,7 @@
     .deck-nav button:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 
     /* ---------- 좁은 화면: 세로로 쌓기 ---------- */
-    @media (max-width: 760px) {
+    @media screen and (max-width: 760px) {
       html { scroll-snap-type: none; }
       .slide { min-height: 0; padding: 8px; }
       .frame { width: 100%; aspect-ratio: auto; container-type: normal; }
@@ -200,18 +196,24 @@
       .cover-copy h1 { font-size: 20px; }
       .cover-meta { left: 20px; right: 20px; bottom: 22px; text-align: left; font-size: 13px; }
       .cover-meta br { display: none; }
-      .cast, .turn, .turn.two, .fun, .world { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+      .duo, .fun, .hear, .rules { grid-template-columns: minmax(0, 1fr); gap: 20px; }
       .words, .loop, .acts { grid-template-columns: 1fr 1fr; gap: 14px; }
-      .turn, .loop, .note { margin-top: 24px; }
-      .person figure { height: 260px; flex: none; }
-      .person img { height: auto; max-height: 100%; max-width: 100%; }
-      .person.robot img { height: auto; max-height: 74%; }
+      .loop, .note { margin-top: 24px; }
       .fun .pic, .acts img { height: 150px; }
       .fun .dark-pic { height: 200px; }
       .fun .bot-pic img { height: 135px; }
-      .world img { height: 220px; }
-      .world dl { gap: 14px; }
-      .inner.scene { display: block; padding: 0; }
+      .inner.scene, .inner.pair { display: block; padding: 0; }
+      .duo { grid-template-rows: none; }
+      .duo > img { grid-row: auto; height: auto; }
+      .duo p { font-size: 16px; }
+      .pair figure { height: auto; aspect-ratio: 3/2; }
+      .pair .say { left: 16px; bottom: -14px; font-size: 15px; }
+      .pair .tell { padding: 30px 20px 32px; }
+      .pair h2 { font-size: 24px; }
+      .pair .tell p:not(.where) { font-size: 16px; }
+      .pair .tell .now { margin-top: 14px !important; }
+      .screen { grid-template-columns: 1fr; height: auto; }
+      .screen > div { height: 210px; }
       .scene > img { height: auto; aspect-ratio: 3/2; }
       .scene .talks { padding: 18px 20px; }
       .scene .talks span { min-width: 54px; }
@@ -223,9 +225,6 @@
       .sum img { height: 190px; }
       .sum p { font-size: 15px; }
       .versus { font-size: 14px; }
-      .screen { height: 190px; }
-      .chap li { grid-template-columns: 1fr; gap: 2px; margin-bottom: 10px; }
-      .chap .bar::before { width: calc(var(--m) * 2.6px); }
       .last { position: relative; }
       .last .card { position: static; border-radius: 0; }
       .last > img { height: 220px; }
@@ -238,7 +237,7 @@
       html { scroll-snap-type: none; }
       * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
       .slide { min-height: 0; padding: 0; break-after: page; }
-      .frame { width: 13.333in; height: 7.5in; }
+      .frame { width: 13.333in; height: 7.5in; aspect-ratio: auto; }
       .deck-nav { display: none; }
     }
   </style>
@@ -254,7 +253,7 @@
         <img class="cover-mira" src="assets/mira-side.png" alt="주인공 미라">
         <img class="cover-007" src="assets/007-side.png" alt="로봇 친구 시드 007">
       </div>
-      <div class="cover-copy"><h1>나를 잊은<br>로봇 친구를<br>되찾는 이야기</h1></div>
+      <div class="cover-copy"><h1>나를 잊은<br>로봇 친구를<br>되찾는 이야기</h1><p>혼자서 즐기는 2인 협동 액션 어드벤처</p></div>
       <p class="cover-meta"><b>SEED 게임 소개서</b><br>WINDUP, 기획안 1.1 기준</p>
     </div></div>
   </section>
@@ -279,33 +278,26 @@
     <div class="frame"><div class="inner">
       <span class="part story-tag">스토리</span>
       <h2 class="title">주인공은 혼자가 편한 사람과, 느려서 버려질 로봇</h2>
-      <div class="cast fill">
-        <div class="person">
-          <figure><img src="assets/mira-front.png" alt="미라 정면"></figure>
-          <h3>미라<small>신입 우주선 조종사</small></h3>
-          <p>어릴 때부터 이사를 많이 다녀 헤어지는 데 지쳤습니다. 그래서 아무와도 친해지지 않으려고 합니다.</p>
-        </div>
-        <div class="person robot">
-          <figure><img src="assets/007-front.png" alt="시드 007 정면"></figure>
-          <h3>시드 007<small>미라의 짝이 된 로봇</small></h3>
-          <p>일이 끝나도 남은 사람이 없는지 꼭 한 번 더 봅니다. 회사는 이 버릇을 고장으로 보고 폐기하려 합니다.</p>
-        </div>
+      <div class="duo fill">
+        <img src="assets/p01.jpg" alt="격납고에 나란히 선 미라와 손을 흔드는 시드 007">
+        <div><h3>미라<small>신입 우주선 조종사</small></h3>
+          <p>어릴 때부터 이사를 많이 다녀 헤어지는 데 지쳤습니다. 그래서 아무와도 친해지지 않으려고 합니다.</p></div>
+        <div><h3>시드 007<small>미라의 짝이 된 로봇</small></h3>
+          <p>일이 끝나도 남은 사람이 없는지 꼭 한 번 더 봅니다. 회사는 이 버릇을 고장으로 보고 폐기하려 합니다.</p></div>
       </div>
       <span class="page"></span>
     </div></div>
   </section>
 
   <section class="slide" data-chapter="story" aria-label="장면: 혼자 먹는 아침">
-    <div class="frame"><div class="inner scene">
-      <img src="assets/s01.jpg" alt="북적이는 식당에서 맞은편 의자에 헬멧을 올려 두고 혼자 아침을 먹는 미라">
-      <div class="talks">
-        <p class="act">누가 앉으려고 하자, 미라는 의자만 조금 빼 주고 자리를 뜬다.</p>
-      </div>
+    <div class="frame"><div class="inner scene tall">
+      <img src="assets/s01.jpg" alt="북적이는 식당에서 맞은편 의자에 헬멧을 올려 두고 혼자 아침을 먹는 미라" style="object-position:30% 50%">
       <div class="tell">
         <p class="where">만남, 첫 출근 날 아침</p>
         <h2>미라는 앞자리에 헬멧을 올려 두고 혼자 먹는다</h2>
         <p>미라는 우주 배달 회사에 갓 들어온 조종사입니다. 이곳에서는 모두가 로봇과 짝을 지어 일합니다.</p>
         <p>미라는 비행 실력은 좋지만, 자기를 귀찮게 하지 않을 짝을 바랍니다.</p>
+        <p class="act">누가 앉으려고 하자, 미라는 의자만 조금 빼 주고 자리를 뜬다.</p>
         <p class="now">이 빈 의자를 기억해 주세요. 마지막 장면에 다시 나옵니다.</p>
       </div>
       <span class="page"></span>
@@ -363,36 +355,28 @@
     </div></div>
   </section>
 
-  <section class="slide" data-chapter="story" aria-label="장면: 펠라고 구조">
-    <div class="frame"><div class="inner scene">
-      <img src="assets/s04.jpg" alt="물에 잠긴 통로에 갇힌 미라에게 줄을 들고 내려온 007">
-      <div class="talks">
-        <div><span>007</span><blockquote class="say">“저기 네 불은 있는데, 너는 없잖아.”</blockquote></div>
-      </div>
-      <div class="tell">
-        <p class="where">친구, 두 번째 행성 펠라고</p>
-        <h2>007이 바다에 뛰어들어 미라를 구한다</h2>
-        <p>바다 도시에서 일하던 미라가 물속에 갇힙니다. 물 위로 구조용 등불이 떠오르자, 기계는 “구조 완료”라고 알립니다.</p>
-        <p>007은 등불만 있고 미라가 없다는 것을 알아챕니다. 시키지 않았는데도 줄을 들고 물속으로 내려갑니다.</p>
-        <p class="now">미라는 살았지만, 007은 물이 들어가 바퀴가 고장 납니다.</p>
-      </div>
-      <span class="page"></span>
-    </div></div>
-  </section>
-
-  <section class="slide" data-chapter="story" aria-label="장면: 파란 링">
-    <div class="frame"><div class="inner scene">
-      <img src="assets/s05.jpg" alt="작업대에 앉은 007의 바퀴에 파란 링을 끼워 주는 미라">
-      <div class="talks">
-        <div><span>007</span><blockquote class="say">“이건 놔둬. 나 오면 알잖아.”</blockquote></div>
-      </div>
-      <div class="tell">
-        <p class="where">친구, 그날 밤</p>
-        <h2>미라가 직접 고쳐 주고 파란 링을 끼운다</h2>
-        <p>이번에는 미라가 007을 안아 올려 바퀴를 닦고, 파란 링을 새로 끼웁니다.</p>
-        <p>바퀴에서 “딸깍, 딸깍” 소리가 남습니다. 미라가 마저 고치려고 하자 007이 말립니다. 그 소리로 자기가 온 걸 알 수 있으니까요.</p>
-        <p class="now">파란 링과 딸깍 소리는 이제 007만의 표시입니다.</p>
-      </div>
+  <section class="slide" data-chapter="story" aria-label="장면: 펠라고">
+    <div class="frame"><div class="inner pair">
+      <article>
+        <figure><img src="assets/s04.jpg" alt="물에 잠긴 통로에 갇힌 미라에게 줄을 들고 내려온 007" style="object-position:50% 40%"><blockquote class="say">“저기 네 불은 있는데, 너는 없잖아.”</blockquote></figure>
+        <div class="tell">
+          <p class="where">친구, 두 번째 행성 펠라고</p>
+          <h2>007이 바다에 뛰어들어 미라를 구한다</h2>
+          <p>바다 도시에서 일하던 미라가 물속에 갇힙니다. 물 위로 구조용 등불이 떠오르자, 기계는 “구조 완료”라고 알립니다.</p>
+          <p>007은 등불만 있고 미라가 없다는 것을 알아챕니다. 시키지 않았는데도 줄을 들고 물속으로 내려갑니다.</p>
+          <p class="now">미라는 살았지만, 007은 물이 들어가 바퀴가 고장 납니다.</p>
+        </div>
+      </article>
+      <article>
+        <figure><img src="assets/s05.jpg" alt="작업대에 앉은 007의 바퀴에 파란 링을 끼워 주는 미라" style="object-position:50% 30%"><blockquote class="say">“이건 놔둬. 나 오면 알잖아.”</blockquote></figure>
+        <div class="tell">
+          <p class="where">친구, 그날 밤</p>
+          <h2>미라가 직접 고쳐 주고 파란 링을 끼운다</h2>
+          <p>이번에는 미라가 007을 안아 올려 바퀴를 닦고, 파란 링을 새로 끼웁니다.</p>
+          <p>바퀴에서 “딸깍, 딸깍” 소리가 남습니다. 미라가 마저 고치려고 하자 007이 말립니다. 그 소리로 자기가 온 걸 알 수 있으니까요.</p>
+          <p class="now">파란 링과 딸깍 소리는 이제 007만의 표시입니다.</p>
+        </div>
+      </article>
       <span class="page"></span>
     </div></div>
   </section>
@@ -505,16 +489,14 @@
   </section>
 
   <section class="slide" data-chapter="story" aria-label="장면: 한 바퀴 더">
-    <div class="frame"><div class="inner scene">
-      <img src="assets/s12.jpg" alt="120척의 배가 거대한 거울에 차광막을 뿌리며 회사를 구한다">
-      <div class="talks">
-        <p class="act">창문 하나가 불빛을 두 번 깜박인다. 안에 있는 사람들이 무사하다는 신호다.</p>
-      </div>
+    <div class="frame"><div class="inner scene tall">
+      <img src="assets/s12.jpg" alt="120척의 배가 거대한 거울에 차광막을 뿌리며 회사를 구한다" style="object-position:100% 50%">
       <div class="tell">
         <p class="where">재회, 회사 바깥 우주</p>
         <h2>“완료” 표시를 믿지 않고 한 바퀴 더 돈다</h2>
         <p>배 120척이 거울에 햇빛을 막는 얇은 막을 뿌립니다. 화면에는 “완료”가 뜹니다.</p>
         <p>하지만 120대의 로봇은 모두 한 번 더 살펴봅니다. 기계가 놓친 틈이 곳곳에 있었습니다. 배들이 한 바퀴를 더 돌아 틈을 모두 메웁니다.</p>
+        <p class="act">창문 하나가 불빛을 두 번 깜박인다. 안에 있는 사람들이 무사하다는 신호다.</p>
         <p class="now">나중에 조사해 보니, 이 로봇들이 아니었다면 모두를 살릴 수 없었습니다.</p>
       </div>
       <span class="page"></span>
@@ -543,16 +525,18 @@
   <section class="slide" data-chapter="world" aria-label="세계관">
     <div class="frame"><div class="inner">
       <span class="part world-tag">세계관</span>
-      <h2 class="title">200년 뒤, 사람과 로봇은 늘 둘이 한 조로 일한다</h2>
-      <div class="world fill">
-        <img src="assets/atrium.jpg" alt="본부 안을 나란히 걷는 사람과 로봇 두 조">
-        <dl>
-          <div><dt>회사</dt><dd>지구 궤도에 떠 있는 거대 배달 회사 밥컴퍼니. 전작 BOB LOGISTICS의 그 회사다.</dd></div>
-          <div><dt>일</dt><dd>물건은 순간이동으로 보내지만, 살아 있는 씨앗은 사람이 배로 직접 가져간다.</dd></div>
-          <div><dt>법</dt><dd>모든 일은 사람 한 명과 로봇 한 대가 짝을 이뤄서 한다.</dd></div>
-          <div class="hot"><dt>규정</dt><dd>배달이 끝나고 돌아오면, 로봇의 기억을 지운다.</dd></div>
-        </dl>
-      </div>
+      <h2 class="title">200년 뒤, 사람과 로봇이 짝을 지어 우주에 씨앗을 나른다</h2>
+      <dl class="rules">
+        <div><dt>회사</dt><dd>지구 궤도에 떠 있는 거대 배달 회사 밥컴퍼니. 전작 BOB LOGISTICS의 그 회사다.</dd></div>
+        <div><dt>일</dt><dd>물건은 순간이동으로 보내지만, 살아 있는 씨앗은 사람이 배로 직접 가져간다.</dd></div>
+        <div><dt>법</dt><dd>모든 일은 사람 한 명과 로봇 한 대가 짝을 이뤄서 한다.</dd></div>
+      </dl>
+      <ul class="acts fill">
+        <li><img src="assets/luma.jpg" alt="초록 행성 루마의 건물" style="object-position:55% 50%"><h3>루마, 초록 행성</h3><p>학교 급식실이 아이들에게 줄 상추 씨앗을 주문했다.</p></li>
+        <li><img src="assets/pelago.jpg" alt="바다 행성 펠라고의 건물" style="object-position:28% 50%"><h3>펠라고, 바다 행성</h3><p>물 위의 국숫집이 옛 국물 냄새를 되찾을 대파 씨앗을 주문했다.</p></li>
+        <li><img src="assets/nival.jpg" alt="설원 행성 니발의 건물" style="object-position:12% 50%"><h3>니발, 설원 행성</h3><p>열차 주방이 백 명이 함께 먹을 완두 씨앗을 주문했다.</p></li>
+        <li><img src="assets/sirocco.jpg" alt="사막 행성 시로코의 건물" style="object-position:62% 50%"><h3>시로코, 사막 행성</h3><p>빵집이 할머니의 참기름을 직접 짤 참깨 씨앗을 주문했다.</p></li>
+      </ul>
       <span class="page"></span>
     </div></div>
   </section>
@@ -568,7 +552,7 @@
           <h3>말하면 움직이는 파트너</h3><p>메뉴를 고르는 대신 친구에게 하듯 말합니다. 시드가 알아듣고 바로 줄을 걸고 길을 엽니다.</p>
         </li>
         <li>
-          <div class="pic" style="background-image:url(assets/s06.jpg);background-position:50% 45%"></div>
+          <div class="pic" style="background-image:url(assets/s11.jpg);background-position:12% 50%"></div>
           <h3>둘이라서 가능한 액션</h3><p>시드가 줄을 걸면 내가 날고, 시드가 배를 몰면 내가 쏩니다. 역할이 계속 바뀝니다.</p>
         </li>
         <li>
@@ -583,73 +567,48 @@
   <section class="slide" data-chapter="play" aria-label="화면 구성">
     <div class="frame"><div class="inner">
       <span class="part play-tag">플레이</span>
-      <h2 class="title">화면이 둘로 나뉘고, 보이는 것이 서로 다르다</h2>
-      <div class="screen" role="img" aria-label="왼쪽 넓은 화면에 미라, 오른쪽 좁은 화면에 시드가 보이는 분할 화면 예시">
-        <div class="l"><img src="assets/mira-back.png" alt=""><span>내 화면: 손으로 조작</span></div>
-        <div class="r"><img src="assets/007-back.png" alt=""><span>시드 화면: 말로 조작</span></div>
+      <h2 class="title">나는 손으로 뛰고, 시드는 말로 움직인다</h2>
+      <div class="screen">
+        <div><img src="assets/p02.jpg" alt="옥상 끝에서 건너편을 바라보는 미라의 뒷모습" style="object-position:50% 25%"><span>내 화면: 손으로 조작</span><span class="mock">화면 예시</span></div>
+        <div><img src="assets/p03.jpg" alt="철제 보 위에서 고리에 줄을 걸려는 시드의 뒷모습" style="object-position:46% 50%"><span>시드 화면: 말로 조작</span><blockquote class="say">“걸어!”</blockquote></div>
       </div>
-      <div class="turn">
-        <p><b>내 화면</b>먼 길과 큰 물체가 보입니다. 달리고, 뛰고, 줄에 매달리고, 쏩니다.</p>
-        <p><b>시드 화면</b>좁은 틈과 숨은 고리가 보입니다. 이걸 보고 시드에게 말합니다.</p>
-        <p><b>같이 있을 때</b>한 화면으로 합쳐집니다. 서로 다른 것을 봐야 할 때만 나뉩니다.</p>
-      </div>
-      <p class="fine">설정 그림을 합성한 화면 예시</p>
-      <span class="page"></span>
-    </div></div>
-  </section>
-
-  <section class="slide" data-chapter="play" aria-label="플레이 예시">
-    <div class="frame"><div class="inner">
-      <span class="part play-tag">플레이</span>
-      <h2 class="title">예를 들어, 건물 사이를 건너는 순간</h2>
-      <svg class="swing" viewBox="0 0 1000 330" role="img" aria-label="시드가 레일 위에서 고리에 줄을 걸고, 미라가 매달려 줄을 감으면 지붕으로, 풀면 창 아래로 간다">
-        <rect width="1000" height="330" rx="16" fill="#eceef4"/>
-        <path d="M0 220H165V330H16Q0 330 0 314Z" fill="#1d5a5f"/>
-        <path d="M800 150H1000V314Q1000 330 984 330H800Z" fill="#1d5a5f"/>
-        <path d="M845 215h110v60H845z" fill="#ece2d4"/>
-        <path d="M330 92H800" stroke="#14262b" stroke-width="7"/>
-        <circle cx="470" cy="112" r="13" fill="none" stroke="#f0861a" stroke-width="7"/>
-        <path d="M470 125L300 236" stroke="#f0861a" stroke-width="4"/>
-        <path d="M168 205C250 262 420 275 560 215S740 122 806 140" fill="none" stroke="#f0861a" stroke-width="6" stroke-dasharray="3 12" stroke-linecap="round"/>
-        <path d="M168 205C300 330 620 345 796 262" fill="none" stroke="#2f7bff" stroke-width="6" stroke-dasharray="3 12" stroke-linecap="round"/>
-        <image href="assets/mira-side.png" x="-150" y="68" width="75" height="156" transform="scale(-1 1)"/>
-        <image href="assets/007-side.png" x="510" y="11" width="42" height="91"/>
-        <g font-size="17" font-weight="800" fill="#14262b">
-          <text x="600" y="66">시드가 고리에 줄을 건다</text>
-          <text x="600" y="188" text-anchor="end">줄을 감으면 지붕 위로</text>
-          <text x="640" y="266" text-anchor="middle">줄을 풀면 창문 아래로</text>
-          <text x="900" y="251" text-anchor="middle">도착</text>
-        </g>
-      </svg>
       <ol class="loop">
         <li><b>1. 찾는다</b>내 쪽에선 안 보이는 고리를 시드 화면에서 발견</li>
         <li><b>2. 말한다</b>“오른쪽! 걸어!” 시드가 달려가 줄을 건다</li>
         <li><b>3. 뛴다</b>내가 점프해 줄에 매달린다</li>
-        <li><b>4. 고른다</b>줄을 감거나 풀어 위아래 길을 정한다</li>
+        <li><b>4. 고른다</b>줄을 감으면 지붕 위로, 풀면 창문 아래로 간다</li>
       </ol>
       <span class="page"></span>
     </div></div>
   </section>
 
-  <section class="slide" data-chapter="play" aria-label="말로 하는 조작">
+  <section class="slide" data-chapter="play" aria-label="말과 기억">
     <div class="frame"><div class="inner">
       <span class="part play-tag">플레이</span>
-      <h2 class="title">로봇에게 하는 말은 짧고 쉽다</h2>
-      <ul class="words">
-        <li class="call"><b>“시드”</b>부르면 돌아보고 대답한다</li>
-        <li><b>“왼쪽” “오른쪽”</b>갈 방향을 정한다</li>
-        <li><b>“걸어”</b>와이어를 고리에 건다</li>
-        <li><b>“잡아”</b>줄이나 방향을 그대로 유지한다</li>
-        <li><b>“풀어”</b>줄을 느슨하게 한다</li>
-        <li><b>“지금”</b>준비한 행동을 바로 한다</li>
-        <li><b>“이리 와”</b>내 옆으로 부른다</li>
-        <li><b>“멈춰”</b>방금 한 말을 취소한다</li>
-      </ul>
-      <div class="turn">
-        <p><b>마이크가 없어도 된다</b>모든 말은 버튼으로 대신할 수 있습니다.</p>
-        <p><b>목소리는 저장하지 않는다</b>기기 안에서만 알아듣고 어디로도 보내지 않습니다.</p>
-        <p><b>실패해도 금방 다시</b>직전 5~20초 안에서 이어집니다.</p>
+      <h2 class="title">시드는 내 말을 알아듣고, 내 버릇을 기억한다</h2>
+      <div class="hear fill">
+        <div>
+          <h3>이렇게 말하면 된다</h3>
+          <ul class="words">
+            <li class="call"><b>“시드”</b>부르면 돌아보고 대답한다</li>
+            <li><b>“오른쪽”</b>갈 방향을 정한다</li>
+            <li><b>“걸어”</b>와이어를 고리에 건다</li>
+            <li><b>“지금”</b>준비한 행동을 바로 한다</li>
+          </ul>
+        </div>
+        <div>
+          <h3>함께 다닐수록 먼저 제안한다</h3>
+          <table class="versus">
+            <thead><tr><th scope="col">내가 한 행동</th><th class="mine" scope="col">나중에 시드가 먼저</th></tr></thead>
+            <tbody>
+              <tr><td>줄을 타고 늘 높은 길로 갔다</td><td class="mine">“위로 갈까?” 하며 높은 고리를 비춘다</td></tr>
+              <tr><td>씨앗을 다 심고도 한 바퀴 더 날았다</td><td class="mine">“우리 하던 대로?” 하며 한 바퀴를 권한다</td></tr>
+              <tr><td>고친 시드를 직접 안아 내려 줬다</td><td class="mine">다음 턱에서 두 팔을 벌리고 기다린다</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
+      <p class="note">마이크가 없으면 버튼으로 똑같이 할 수 있습니다. 목소리는 기기 안에서만 알아듣고 저장하지 않습니다.</p>
       <span class="page"></span>
     </div></div>
   </section>
@@ -659,51 +618,12 @@
       <span class="part play-tag">플레이</span>
       <h2 class="title">행성이 바뀌면 노는 방법도 바뀐다</h2>
       <ul class="acts fill">
-        <li><img src="assets/luma.jpg" alt="초록 행성 루마" style="object-position:55% 50%"><h3>날면서 씨앗 쏘기</h3><p>시드가 배를 몰고, 나는 하늘에서 밭에 씨앗을 쏩니다.</p><small>루마, 초록 행성</small></li>
-        <li><img src="assets/pelago.jpg" alt="바다 행성 펠라고" style="object-position:28% 50%"><h3>잠수해 탈출하기</h3><p>시드가 줄을 옮겨 걸면, 벽을 차며 거센 물살을 건넙니다.</p><small>펠라고, 바다 행성</small></li>
-        <li><img src="assets/nival.jpg" alt="설원 행성 니발" style="object-position:12% 50%"><h3>달리는 열차 위 질주</h3><p>눈보라로 앞이 안 보이면, 시드의 신호를 믿고 뜁니다.</p><small>니발, 설원 행성</small></li>
-        <li><img src="assets/sirocco.jpg" alt="사막 행성 시로코" style="object-position:62% 50%"><h3>모래배로 사막 항해</h3><p>걸어 다니는 도시를 쫓아가고, 거대한 거울을 타고 오릅니다.</p><small>시로코, 사막 행성</small></li>
+        <li><img src="assets/p04.jpg" alt="날아가는 배에서 밭에 씨앗을 쏘는 미라" style="object-position:62% 50%"><h3>날면서 씨앗 쏘기</h3><p>시드가 배를 몰고, 나는 하늘에서 밭에 씨앗을 쏩니다.</p><small>루마, 초록 행성</small></li>
+        <li><img src="assets/p05.jpg" alt="바닷속에서 줄을 잡고 물살을 건너는 미라와 시드" style="object-position:50% 50%"><h3>잠수해 탈출하기</h3><p>시드가 줄을 옮겨 걸면, 벽을 차며 거센 물살을 건넙니다.</p><small>펠라고, 바다 행성</small></li>
+        <li><img src="assets/p06.jpg" alt="눈 덮인 열차 지붕 위를 달리는 미라와 시드" style="object-position:62% 50%"><h3>달리는 열차 위 질주</h3><p>눈보라로 앞이 안 보이면, 시드의 신호를 믿고 뜁니다.</p><small>니발, 설원 행성</small></li>
+        <li><img src="assets/p07.jpg" alt="모래배를 타고 사막을 달리는 미라와 시드" style="object-position:25% 50%"><h3>모래배로 사막 항해</h3><p>걸어 다니는 도시를 쫓아가고, 거대한 거울을 타고 오릅니다.</p><small>시로코, 사막 행성</small></li>
       </ul>
-      <p class="note" style="margin-top:calc(var(--u) * 1.6)"><b>마지막 무대는 우주 본부.</b> 그동안 익힌 와이어, 비행, 사격을 모두 써서 120척 편대와 함께 본부를 구합니다.</p>
-      <span class="page"></span>
-    </div></div>
-  </section>
-
-  <section class="slide" data-chapter="play" aria-label="기억 시스템">
-    <div class="frame"><div class="inner">
-      <span class="part play-tag">플레이</span>
-      <h2 class="title">시드는 내 플레이를 기억하고, 먼저 제안한다</h2>
-      <table class="versus">
-        <thead><tr><th scope="col">내가 한 행동</th><th class="mine" scope="col">나중에 시드가 먼저</th></tr></thead>
-        <tbody>
-          <tr><td>줄을 타고 늘 높은 길로 갔다</td><td class="mine">“위로 갈까?” 하며 높은 고리를 비춘다</td></tr>
-          <tr><td>씨앗을 다 심고도 한 바퀴 더 날았다</td><td class="mine">“우리 하던 대로?” 하며 한 바퀴를 권한다</td></tr>
-          <tr><td>고친 시드를 직접 안아 내려 줬다</td><td class="mine">다음 턱에서 두 팔을 벌리고 기다린다</td></tr>
-        </tbody>
-      </table>
-      <div class="turn two">
-        <p><b>같은 게임도 사람마다 다르다</b>내가 한 선택에 따라 시드가 건네는 제안이 달라집니다.</p>
-        <p><b>점수로 보여 주지 않는다</b>친밀도 숫자나 게이지가 없습니다. 시드의 말과 몸짓이 달라질 뿐입니다.</p>
-      </div>
-      <span class="page"></span>
-    </div></div>
-  </section>
-
-  <section class="slide" data-chapter="play" aria-label="전체 분량">
-    <div class="frame"><div class="inner">
-      <span class="part play-tag">플레이</span>
-      <h2 class="title">목표 분량은 9시간 30분, 그중 92%를 직접 조작한다</h2>
-      <ol class="chap">
-        <li><b>본부, 첫 출근</b><span class="bar" style="--m:36">36분</span><span>기본 조작, 와이어 훈련</span></li>
-        <li class="hot"><b>루마</b><span class="bar" style="--m:75">75분</span><span>와이어 이동, 비행 파종</span></li>
-        <li class="hot"><b>펠라고</b><span class="bar" style="--m:86">86분</span><span>쾌속정, 잠수 탈출, 로봇 수리</span></li>
-        <li class="hot"><b>니발</b><span class="bar" style="--m:80">80분</span><span>열차 질주, 눈보라 협동</span></li>
-        <li class="hot"><b>시로코</b><span class="bar" style="--m:88">88분</span><span>모래배, 거울 등반, 저공 파종</span></li>
-        <li><b>새 파트너와 비행</b><span class="bar" style="--m:48">48분</span><span>고속 비행, 저중력 이동</span></li>
-        <li><b>본부 잠입</b><span class="bar" style="--m:57">57분</span><span>잠입, 추격</span></li>
-        <li><b>본부 구조</b><span class="bar" style="--m:80">80분</span><span>인명 구조, 120척 편대 비행</span></li>
-        <li><b>엔딩</b><span class="bar" style="--m:20">20분</span><span>마지막 아침</span></li>
-      </ol>
+      <p class="note"><b>마지막 무대는 우주 본부.</b> 익힌 기술을 모두 써서 120척 편대와 함께 본부를 구합니다.<br><b>목표 분량은 9시간 30분.</b> 엔딩까지 포함한 시간이고, 그중 92%를 직접 조작합니다.</p>
       <span class="page"></span>
     </div></div>
   </section>
