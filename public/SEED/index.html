@@ -52,9 +52,9 @@
 
     /* ---------- 표지 ---------- */
     .cover-word { position: absolute; left: 0; right: 0; top: calc(var(--u) * 3.2); text-align: center; font-family: var(--num); font-weight: 800; font-size: calc(var(--u) * 33); line-height: .9; letter-spacing: .015em; color: var(--orange); }
-    .cover-cast img { position: absolute; }
-    .cover-mira { height: calc(var(--u) * 47); right: 51.5%; bottom: calc(var(--u) * 4.6); transform: scaleX(-1); }
-    .cover-007 { height: calc(var(--u) * 24.6); left: 50%; bottom: calc(var(--u) * 4.9); }
+    .cover-cast { position: absolute; left: 53%; bottom: calc(var(--u) * 4.6); height: calc(var(--u) * 41); aspect-ratio: 935/776; transform: translateX(-50%); }
+    .cover-cast img { position: relative; width: 100%; height: 100%; }
+    .cover-cast::before { content: ""; position: absolute; left: -2%; right: -1%; bottom: -2.5%; height: 7%; background: radial-gradient(closest-side, rgb(20 32 40 / .28), transparent) 0 0/58% 100% no-repeat, radial-gradient(closest-side, rgb(20 32 40 / .28), transparent) 100% 0/42% 100% no-repeat; }
     .cover-copy { position: absolute; left: calc(var(--u) * 5); bottom: calc(var(--u) * 5); width: calc(var(--u) * 27); }
     .cover-copy h1 { font-size: calc(var(--u) * 2.5); font-weight: 800; line-height: 1.36; letter-spacing: -.035em; }
     .cover-meta { position: absolute; right: calc(var(--u) * 5); bottom: calc(var(--u) * 5); text-align: right; font-size: calc(var(--u) * 1.35); color: var(--soft); line-height: 1.6; }
@@ -188,14 +188,14 @@
       .page { right: 16px; bottom: 12px; }
       .title { font-size: 27px; }
       .fill { flex: none; }
-      .cover { min-height: 560px; }
+      .cover { min-height: 590px; }
       .cover-word { top: 24px; font-size: 40vw; }
-      .cover-mira { height: 340px; bottom: 150px; right: 47%; }
-      .cover-007 { height: 178px; bottom: 152px; }
+      .cover-cast { height: auto; left: 50%; width: min(88%, 380px); bottom: 196px; }
       .cover-copy { left: 20px; right: 20px; bottom: 58px; width: auto; }
       .cover-copy h1 { font-size: 20px; }
       .cover-meta { left: 20px; right: 20px; bottom: 22px; text-align: left; font-size: 13px; }
       .cover-meta br { display: none; }
+      .cover-meta b { margin-right: 8px; }
       .duo, .fun, .hear, .rules { grid-template-columns: minmax(0, 1fr); gap: 20px; }
       .words, .loop, .acts { grid-template-columns: 1fr 1fr; gap: 14px; }
       .loop, .note { margin-top: 24px; }
@@ -250,8 +250,7 @@
     <div class="frame"><div class="inner cover">
       <div class="cover-word" aria-hidden="true">SEED</div>
       <div class="cover-cast">
-        <img class="cover-mira" src="assets/mira-side.png" alt="주인공 미라">
-        <img class="cover-007" src="assets/007-side.png" alt="로봇 친구 시드 007">
+        <img src="assets/cover.png" alt="한쪽 무릎을 꿇고 웃으며 시드를 바라보는 미라와, 미라를 올려다보는 시드">
       </div>
       <div class="cover-copy"><h1>나를 잊은<br>로봇 친구를<br>되찾는 이야기</h1><p>혼자서 즐기는 2인 협동 액션 어드벤처</p></div>
       <p class="cover-meta"><b>SEED 게임 소개서</b><br>WINDUP, 기획안 1.1 기준</p>
