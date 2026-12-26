@@ -5,9 +5,10 @@
 | 슬라이드 | YouTube ID |
 |---|---|
 | BOB LOGISTICS | `zjAO7nhO3EY` |
-| KEY DEPARTMENT 트레일러 | `rj4APaA5Ugo` |
+| KEY DEPARTMENT 트레일러 | `zJr2W-GMlt8` |
 | PAN, PLEASE! | `24gQ3UxWS3E` |
-| PALETTIA | `2mGAF3gXFSU` |
+| FESTISLE 트레일러 | `3Vd0lFqGbqk` |
+| PALETTIA | `ZSYW_LFn9rM` |
 | OMG: Oh My Gravity | `SCreNRjhbbI` |
 
 영상을 바꾸려면 `index.html`에서 해당 슬라이드의 `src="https://www.youtube.com/embed/<ID>"`를 고치면 됩니다.
