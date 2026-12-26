@@ -5,7 +5,7 @@
 | 슬라이드 | YouTube ID |
 |---|---|
 | BOB LOGISTICS | `zjAO7nhO3EY` |
-| KEY DEPARTMENT 트레일러 | `rj4APaA5Ugo` |
+| KEY DEPARTMENT 트레일러 | `zJr2W-GMlt8` |
 | PAN, PLEASE! | `24gQ3UxWS3E` |
 | FESTISLE 트레일러 | `3Vd0lFqGbqk` |
 | PALETTIA | `ZSYW_LFn9rM` |
