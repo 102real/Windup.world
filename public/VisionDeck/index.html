@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>WINDUP Company Profile</title>
-  <meta name="description" content="WINDUP 기업소개서: 회사와 대표자, 두 브랜드 WINDUP과 BITPICK, 게임 라인업, 2026 연혁과 성과, 2027 출시 로드맵">
+  <title>WINDUP IR 2026.12</title>
+  <meta name="description" content="WINDUP IR 자료: 회사와 대표자, 두 브랜드 WINDUP과 BITPICK, 2027 라인업 6종, 2026 성과, 2027 출시 로드맵">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@700;800;900&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@800&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@700;800;900&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <style>
@@ -17,8 +17,8 @@
       --bg: #0a0a0a;
       --ink: #f2f2f2;
       --soft: #c9c9c9;
-      --muted: #8a8a8a;
-      --dim: #5e5e5e;
+      --muted: #ababab;
+      --dim: #909090;
       --line: rgba(255,255,255,.12);
       --line-strong: rgba(255,255,255,.22);
       --card: rgba(255,255,255,.03);
@@ -43,18 +43,16 @@
     .slide-inner { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; padding: calc(var(--u) * 6.6) calc(var(--u) * 6.6) calc(var(--u) * 4.4); }
     .slide-inner::before { content: ""; position: absolute; left: calc(var(--u) * 6.6); right: calc(var(--u) * 6.6); top: calc(var(--u) * 3.6); height: 1px; background: linear-gradient(90deg, transparent, var(--line) 15%, var(--line) 85%, transparent); }
     .bare .slide-inner::before { display: none; }
-    .page-no { position: absolute; right: calc(var(--u) * 6.6); bottom: calc(var(--u) * 2.6); z-index: 3; color: var(--dim); font-family: var(--mono); font-size: calc(var(--u) * .82); font-variant-numeric: tabular-nums; letter-spacing: .08em; }
+    .page-no { position: absolute; right: calc(var(--u) * 6.6); bottom: calc(var(--u) * 2.6); z-index: 3; color: var(--dim); font-family: var(--mono); font-size: calc(var(--u) * 1); font-variant-numeric: tabular-nums; letter-spacing: .08em; }
 
     /* ---------- type ---------- */
-    .sec { display: flex; align-items: center; gap: calc(var(--u) * 1.3); color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .86); font-weight: 500; letter-spacing: .22em; text-transform: uppercase; }
-    .sec b { color: var(--ink); font-weight: 500; letter-spacing: .08em; }
-    .sec i { width: calc(var(--u) * 2.8); height: 1px; background: var(--line-strong); }
-    .title { margin-top: calc(var(--u) * 1.5); font-size: calc(var(--u) * 3.4); font-weight: 800; line-height: 1.12; letter-spacing: -.035em; word-break: keep-all; }
-    .lead { margin-top: calc(var(--u) * 1.6); max-width: calc(var(--u) * 70); color: var(--soft); font-size: calc(var(--u) * 1.35); font-weight: 500; line-height: 1.55; word-break: keep-all; }
+    .sec { display: flex; align-items: center; gap: calc(var(--u) * 1.3); color: var(--muted); font-size: calc(var(--u) * 1.2); font-weight: 700; letter-spacing: -.01em; }
+    .title { margin-top: calc(var(--u) * .9); font-size: calc(var(--u) * 3.4); font-weight: 800; line-height: 1.12; letter-spacing: -.035em; word-break: keep-all; }
+    .lead { margin-top: calc(var(--u) * 1.6); max-width: calc(var(--u) * 70); color: var(--soft); font-size: calc(var(--u) * 1.5); font-weight: 500; line-height: 1.55; word-break: keep-all; }
     .silver { background: linear-gradient(180deg, #ffffff 0%, #e2e2e2 42%, #8c8c8c 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .display { font-family: var(--display); font-weight: 800; letter-spacing: -.02em; }
     .mono { font-family: var(--mono); letter-spacing: .16em; text-transform: uppercase; }
-    .pill { display: inline-flex; align-items: center; gap: calc(var(--u) * .6); width: fit-content; border: 1px solid var(--line-strong); border-radius: 999px; padding: calc(var(--u) * .42) calc(var(--u) * .95); background: rgba(10,10,10,.6); backdrop-filter: blur(6px); color: var(--ink); font-family: var(--mono); font-size: calc(var(--u) * .78); letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; }
+    .pill { display: inline-flex; align-items: center; gap: calc(var(--u) * .6); width: fit-content; border: 1px solid var(--line-strong); border-radius: 999px; padding: calc(var(--u) * .42) calc(var(--u) * .95); background: rgba(10,10,10,.6); backdrop-filter: blur(6px); color: var(--ink); font-size: calc(var(--u) * 1); font-weight: 600; white-space: nowrap; }
     .pill.solid { border-color: #fff; background: #f2f2f2; color: #0a0a0a; }
     .card { border: 1px solid var(--line); border-radius: calc(var(--u) * .9); background: var(--card); }
     .shot { overflow: hidden; border: 1px solid var(--line); border-radius: calc(var(--u) * .9); background: #000; }
@@ -65,24 +63,23 @@
     .wordmark { font-family: var(--display); font-size: calc(var(--u) * 12.5); font-weight: 900; line-height: .9; letter-spacing: -.045em; }
     .cover h1 { margin-top: calc(var(--u) * 3.4); font-size: calc(var(--u) * 2.6); font-weight: 800; letter-spacing: -.03em; }
     .cover h1 span { color: #a9a9a9; }
-    .cover p { margin-top: calc(var(--u) * 1.1); color: var(--muted); font-size: calc(var(--u) * 1.3); font-weight: 500; }
+    .cover p { margin-top: calc(var(--u) * 1.1); color: var(--muted); font-size: calc(var(--u) * 1.45); font-weight: 500; }
     .cover-rule { width: calc(var(--u) * 3.2); height: 1px; margin: calc(var(--u) * 3.6) 0 calc(var(--u) * 2.4); background: var(--line-strong); }
     .cover-meta { display: grid; gap: calc(var(--u) * 1.1); justify-items: center; }
-    .cover-meta .mono { color: var(--muted); font-size: calc(var(--u) * .86); }
+    .cover-meta .mono { color: var(--muted); font-size: calc(var(--u) * 1.05); }
     .cover-meta b { font-size: calc(var(--u) * 1.6); font-weight: 600; color: #bdbdbd; }
     .cover-meta b strong { color: #fff; font-weight: 800; }
     .contacts { display: flex; gap: calc(var(--u) * 1); margin-top: calc(var(--u) * 3.4); }
 
     /* ---------- company ---------- */
-    .facts-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 2.2); margin-top: calc(var(--u) * 4.2); }
-    .fact-cell { border-top: 1px solid var(--line); padding-top: calc(var(--u) * 1.5); }
-    .fact-cell span { display: block; color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .86); letter-spacing: .2em; }
-    .fact-cell b { display: block; margin-top: calc(var(--u) * .9); font-size: calc(var(--u) * 1.7); font-weight: 800; }
-    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 1.7); margin-top: calc(var(--u) * 3.4); }
-    .pillar { padding: calc(var(--u) * 2.2) calc(var(--u) * 2.2) calc(var(--u) * 2.4); }
-    .pillar span { color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .86); letter-spacing: .2em; }
-    .pillar b { display: block; margin-top: calc(var(--u) * 1.4); font-size: calc(var(--u) * 2); font-weight: 800; }
-    .pillar p { margin-top: calc(var(--u) * .7); color: var(--muted); font-size: calc(var(--u) * 1.3); }
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 2.4); margin-top: auto; }
+    .metrics b { display: block; font-family: var(--display); font-size: calc(var(--u) * 5); font-weight: 900; line-height: 1; letter-spacing: -.045em; white-space: nowrap; }
+    .metrics b small { margin-left: calc(var(--u) * .25); font-family: var(--sans); font-size: calc(var(--u) * 1.9); font-weight: 800; letter-spacing: -.02em; }
+    .metrics span { display: block; margin-top: calc(var(--u) * 1); color: var(--soft); font-size: calc(var(--u) * 1.25); font-weight: 600; }
+    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 2.4); margin: calc(var(--u) * 4) 0 calc(var(--u) * 2.6); }
+    .pillar { border-top: 1px solid var(--line-strong); padding-top: calc(var(--u) * 1.5); }
+    .pillar b { display: block; font-size: calc(var(--u) * 1.8); font-weight: 800; }
+    .pillar p { margin-top: calc(var(--u) * .5); color: var(--muted); font-size: calc(var(--u) * 1.3); }
 
     /* ---------- founder ---------- */
     .founder { flex: 1; display: grid; grid-template-columns: 38fr 62fr; gap: calc(var(--u) * 4); margin-top: calc(var(--u) * 3.4); }
@@ -90,43 +87,33 @@
     .founder-role { margin-top: calc(var(--u) * 1.3); color: var(--muted); font-size: calc(var(--u) * 1.4); line-height: 1.5; }
     .founder-works { display: grid; gap: calc(var(--u) * 2); margin-top: calc(var(--u) * 3.4); }
     .founder-works b { display: block; font-family: var(--display); font-size: calc(var(--u) * 1.8); font-weight: 800; letter-spacing: -.01em; }
-    .founder-works p { margin-top: calc(var(--u) * .5); color: var(--muted); font-size: calc(var(--u) * 1.15); line-height: 1.5; }
-    .cv h3 { margin-bottom: calc(var(--u) * 1.1); color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .86); font-weight: 500; letter-spacing: .2em; }
+    .founder-works p { margin-top: calc(var(--u) * .5); color: var(--muted); font-size: calc(var(--u) * 1.25); line-height: 1.5; }
+    .cv h3 { margin-bottom: calc(var(--u) * 1.1); color: var(--muted); font-size: calc(var(--u) * 1.02); font-weight: 600; }
     .cv h3 + ul + h3 { margin-top: calc(var(--u) * 2.8); }
     .cv li { display: flex; justify-content: space-between; gap: calc(var(--u) * 2); padding: calc(var(--u) * .78) 0; border-bottom: 1px solid rgba(255,255,255,.06); }
-    .cv li b { font-size: calc(var(--u) * 1.45); font-weight: 700; word-break: keep-all; }
-    .cv li span { flex: none; color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * 1.02); }
+    .cv li b { font-size: calc(var(--u) * 1.5); font-weight: 700; word-break: keep-all; }
+    .cv li span { flex: none; color: var(--muted); font-size: calc(var(--u) * 1.15); font-variant-numeric: tabular-nums; }
 
     /* ---------- brands ---------- */
     .org-top { display: flex; justify-content: space-between; align-items: end; gap: calc(var(--u) * 4); }
     .org-count { display: flex; gap: calc(var(--u) * 2.4); margin-bottom: calc(var(--u) * .5); }
     .org-count div { text-align: right; }
     .org-count b { display: block; font-family: var(--display); font-size: calc(var(--u) * 2.1); font-weight: 900; line-height: 1; letter-spacing: -.03em; }
-    .org-count span { display: block; margin-top: calc(var(--u) * .45); color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .7); letter-spacing: .18em; }
-    .brands { flex: 1; display: grid; grid-template-columns: 58fr 42fr; gap: calc(var(--u) * 2); margin-top: calc(var(--u) * 2.4); min-height: 0; }
-    .brand { --tile: 1fr; min-width: 0; display: flex; flex-direction: column; padding: calc(var(--u) * 2) calc(var(--u) * 2.2) calc(var(--u) * 2); border-top: 2px solid #f2f2f2; }
-    .brand .kicker { color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .74); letter-spacing: .2em; }
-    .brand-head b { display: block; margin-top: calc(var(--u) * .6); font-family: var(--display); font-size: calc(var(--u) * 2.8); font-weight: 900; line-height: 1; letter-spacing: -.03em; }
-    .brand-line { margin-top: calc(var(--u) * .8); font-size: calc(var(--u) * 1.5); font-weight: 800; letter-spacing: -.02em; }
-    .brand-desc { margin-top: calc(var(--u) * .9); color: var(--soft); font-size: calc(var(--u) * 1.06); line-height: 1.6; word-break: keep-all; }
-    .brand-attrs { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 1.4); margin: calc(var(--u) * 1.3) 0 0; }
-    .brand-attrs div { border-top: 1px solid var(--line); padding-top: calc(var(--u) * .7); }
-    .brand-attrs dt { color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .7); letter-spacing: .2em; }
-    .brand-attrs dd { margin: calc(var(--u) * .3) 0 0; font-size: calc(var(--u) * 1.02); font-weight: 700; word-break: keep-all; }
-    .brand .org-titles { margin-top: auto; padding-top: calc(var(--u) * 1.5); grid-template-columns: repeat(4, 1fr); }
-    .brand.bitpick .org-titles { grid-template-columns: repeat(2, 1fr); }
+    .org-count span { display: block; margin-top: calc(var(--u) * .45); color: var(--muted); font-size: calc(var(--u) * 1); }
+    .brands { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 2); margin: calc(var(--u) * 2) 0 calc(var(--u) * 2.2); min-height: 0; }
+    .brand { min-width: 0; display: flex; flex-direction: column; padding: calc(var(--u) * 3) calc(var(--u) * 3) calc(var(--u) * 2.6); border-top: 2px solid #f2f2f2; }
+    .brand .kicker { color: var(--muted); font-size: calc(var(--u) * 1.25); font-weight: 600; }
+    .brand-head b { display: block; margin-top: calc(var(--u) * 1.1); font-family: var(--display); font-size: calc(var(--u) * 4.4); font-weight: 900; line-height: 1; letter-spacing: -.03em; }
+    .brand-line { margin-top: calc(var(--u) * 1.7); font-size: calc(var(--u) * 1.9); font-weight: 800; letter-spacing: -.02em; }
+    .brand-desc { margin-top: calc(var(--u) * 1.1); color: var(--soft); font-size: calc(var(--u) * 1.35); line-height: 1.6; word-break: keep-all; }
+    .brand-attrs { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 1.4); margin: auto 0 0; }
+    .brand-attrs div { border-top: 1px solid var(--line); padding-top: calc(var(--u) * 1); }
+    .brand-attrs dt { color: var(--muted); font-size: calc(var(--u) * 1.1); }
+    .brand-attrs dd { margin: calc(var(--u) * .3) 0 0; font-size: calc(var(--u) * 1.35); font-weight: 700; word-break: keep-all; }
     .brand.bitpick { border-top-color: #c6ff00; background: linear-gradient(180deg, rgba(198,255,0,.05), rgba(255,255,255,.02) 40%); }
     .brand.bitpick .brand-head b { color: #fff; font-family: Silkscreen, var(--display); font-weight: 700; letter-spacing: .02em; }
     .brand.bitpick .brand-line { font-family: Galmuri11, var(--sans); font-weight: 400; }
     .brand.bitpick .kicker { color: #c6ff00; }
-    .org-titles { display: grid; grid-template-columns: repeat(3, var(--tile)); gap: calc(var(--u) * 1.1); }
-    .org-title { min-width: 0; }
-    .org-title img, .org-title .tile { width: 100%; aspect-ratio: 16/9; height: auto; object-fit: cover; border: 1px solid var(--line); border-radius: calc(var(--u) * .5); }
-    .org-title b { display: block; margin-top: calc(var(--u) * .7); overflow: hidden; font-family: var(--display); font-size: calc(var(--u) * .98); font-weight: 800; letter-spacing: -.01em; white-space: nowrap; text-overflow: ellipsis; }
-    .org-title small { display: flex; align-items: center; gap: calc(var(--u) * .45); margin-top: calc(var(--u) * .3); color: var(--muted); font-size: calc(var(--u) * .84); }
-    .org-title small i { width: calc(var(--u) * .5); height: calc(var(--u) * .5); border: 1px solid var(--muted); border-radius: 50%; }
-    .org-title small.live { color: var(--ink); }
-    .org-title small.live i { border-color: #fff; background: #fff; box-shadow: 0 0 calc(var(--u) * .6) rgba(255,255,255,.6); }
 
 
     /* ---------- game detail (copy left, media right) ---------- */
@@ -134,51 +121,72 @@
     .detail-copy { display: flex; flex-direction: column; min-height: 0; }
     .detail-copy .pill { margin-top: calc(var(--u) * 2.4); }
     .game-name { margin-top: calc(var(--u) * 1.2); font-family: var(--display); font-size: calc(var(--u) * 3.5); font-weight: 900; line-height: 1; letter-spacing: -.035em; }
-    .game-sub { margin-top: calc(var(--u) * .7); color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .84); letter-spacing: .16em; text-transform: uppercase; }
-    .detail-copy .tagline { margin-top: calc(var(--u) * 1.9); font-size: calc(var(--u) * 1.75); font-weight: 800; line-height: 1.3; letter-spacing: -.03em; word-break: keep-all; }
-    .detail-copy .desc { margin-top: calc(var(--u) * 1); color: var(--soft); font-size: calc(var(--u) * 1.18); line-height: 1.62; word-break: keep-all; }
+    .game-sub { margin-top: calc(var(--u) * .7); color: var(--muted); font-size: calc(var(--u) * 1.2); font-weight: 600; }
+    .detail-copy .tagline { margin-top: calc(var(--u) * 1.9); font-size: calc(var(--u) * 1.9); font-weight: 800; line-height: 1.3; letter-spacing: -.03em; word-break: keep-all; }
+    .detail-copy .desc { margin-top: calc(var(--u) * 1); color: var(--soft); font-size: calc(var(--u) * 1.28); line-height: 1.62; word-break: keep-all; }
     .spec { display: grid; grid-template-columns: 1fr 1fr; gap: 0 calc(var(--u) * 1.6); margin-top: auto; }
     .spec div { padding: calc(var(--u) * .9) 0; border-top: 1px solid var(--line); }
-    .spec span { display: block; color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .74); letter-spacing: .18em; }
-    .spec b { display: block; margin-top: calc(var(--u) * .35); font-size: calc(var(--u) * 1.2); font-weight: 700; }
+    .spec span { display: block; color: var(--muted); font-size: calc(var(--u) * 1); }
+    .spec b { display: block; margin-top: calc(var(--u) * .35); font-size: calc(var(--u) * 1.34); font-weight: 700; }
     .media { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: calc(var(--u) * 1.1); align-content: center; }
     .media .shot { aspect-ratio: 16/9; }
     .media .shot.main { grid-column: 1 / -1; }
     .media .shot.contain img { object-fit: contain; }
 
 
-    /* ---------- bitpick lineup ---------- */
-    .studio-head { display: flex; justify-content: space-between; align-items: end; gap: calc(var(--u) * 4); }
-    .studio-head .title { font-family: var(--display); font-weight: 900; letter-spacing: -.035em; }
-    .studio-head .motto { margin-bottom: calc(var(--u) * .4); color: var(--muted); font-size: calc(var(--u) * 1.3); text-align: right; line-height: 1.5; }
-    .studio-head .motto b { display: block; white-space: nowrap; color: var(--ink); font-family: var(--display); font-size: calc(var(--u) * 1.5); font-weight: 800; letter-spacing: -.01em; }
-    .lineup { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 1.7); margin-top: calc(var(--u) * 3.2); }
-    .lineup-card { overflow: hidden; }
-    .lineup-card .cover-img { position: relative; aspect-ratio: 16/9.6; border-bottom: 1px solid var(--line); }
-    .lineup-card .cover-img img { height: 100%; object-fit: cover; }
-    .lineup-card .cover-img .pill { position: absolute; left: calc(var(--u) * 1.2); bottom: calc(var(--u) * 1.1); }
-    .lineup-card .body { padding: calc(var(--u) * 1.7) calc(var(--u) * 2) calc(var(--u) * 2); }
-    .lineup-card b { display: block; font-family: var(--display); font-size: calc(var(--u) * 2); font-weight: 900; letter-spacing: -.025em; }
-    .lineup-card p { margin-top: calc(var(--u) * .8); font-size: calc(var(--u) * 1.3); font-weight: 700; word-break: keep-all; }
-    .lineup-card small { display: block; margin-top: calc(var(--u) * .5); color: var(--muted); font-size: calc(var(--u) * 1.05); }
+    /* ---------- 2027 lineup: columns are release windows ---------- */
+    .lu { flex: 1; min-height: 0; display: grid; grid-template-columns: 2.08fr 1fr 1fr; gap: calc(var(--u) * 1.8); margin: calc(var(--u) * 2) 0 calc(var(--u) * .8); }
+    .lu-col { min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+    .lu-col h3 { display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid #f2f2f2; padding: calc(var(--u) * .8) 0 calc(var(--u) * .9); font-size: calc(var(--u) * 1.5); font-weight: 800; letter-spacing: -.02em; }
+    .lu-col h3 span { color: var(--muted); font-size: calc(var(--u) * 1.1); font-weight: 600; }
+    .lu-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: calc(var(--u) * 1.3) calc(var(--u) * 1.4); }
+    .lu-card { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+    .lu-art { flex: 1; min-height: 0; position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: calc(var(--u) * .7); background: #000; }
+    .lu-art img { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+    .lu-art.fade::after { content: ""; position: absolute; inset: auto 0 0; height: 16%; background: linear-gradient(180deg, transparent, #101214 55%); }
+    .lu-name { display: flex; justify-content: space-between; align-items: baseline; gap: calc(var(--u) * .6); margin-top: calc(var(--u) * .7); }
+    .lu-name b { font-family: var(--display); font-size: calc(var(--u) * 1.3); font-weight: 800; letter-spacing: -.02em; white-space: nowrap; }
+    .lu-name span { flex: none; color: var(--muted); font-size: calc(var(--u) * .95); font-weight: 600; }
+    .lu-name .lime { color: #c6ff00; }
+    .lu-card p { margin-top: calc(var(--u) * .15); color: var(--soft); font-size: calc(var(--u) * 1.15); font-weight: 600; }
+    .lu-card.tall b { font-size: calc(var(--u) * 1.8); }
+    .lu-card.tall p { font-size: calc(var(--u) * 1.3); color: var(--ink); }
+    .lu-card.tall p + p { margin-top: calc(var(--u) * .3); color: var(--muted); font-size: calc(var(--u) * 1.08); font-weight: 500; }
 
+    /* ---------- SEED: first screen of the SEED deck, redrawn at any size ---------- */
+    .seed-art { container-type: size; background: linear-gradient(180deg, #dfe2ea, #dcdfe8 60%, #d3d7e1); }
+    .seed-art i { position: absolute; left: 0; right: 0; top: 3cqh; color: #f0861a; font-family: "Barlow Semi Condensed", var(--display); font-size: 33cqw; font-style: normal; font-weight: 800; line-height: .9; letter-spacing: .015em; text-align: center; }
+    .seed-art img { position: absolute; inset: auto auto 6cqh 53%; width: auto; height: 73cqh; object-fit: contain; transform: translateX(-50%); }
+    .seed-art.portrait i { top: 7cqh; font-size: 46cqw; }
+    .seed-art.portrait img { left: 50%; bottom: 7cqh; width: 92cqw; height: auto; }
+    .frame.seed { border-color: transparent; background: linear-gradient(180deg, #dfe2ea, #dcdfe8 60%, #d3d7e1); color: #14262b; }
+    .seed::before, .seed .slide-inner::before { display: none; }
+    .seed .sec, .seed .page-no, .seed .spec span { color: #3c4f55; }
+    .seed-stage { position: absolute; right: calc(var(--u) * 2); top: 0; bottom: 0; width: calc(var(--u) * 60); }
+    .seed-stage i { position: absolute; left: 0; right: 0; top: calc(var(--u) * 5); color: #f0861a; font-family: "Barlow Semi Condensed", var(--display); font-size: calc(var(--u) * 27.5); font-style: normal; font-weight: 800; line-height: .9; letter-spacing: .015em; text-align: center; }
+    .seed-stage img { position: absolute; left: 52%; bottom: calc(var(--u) * 4.6); width: auto; height: calc(var(--u) * 38); transform: translateX(-50%); filter: drop-shadow(0 calc(var(--u) * .8) calc(var(--u) * 1) rgba(20,32,40,.22)); }
+    .seed-copy { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; width: calc(var(--u) * 29); }
+    .seed-tier { margin-top: calc(var(--u) * 5); font-size: calc(var(--u) * 1.9); font-weight: 800; letter-spacing: -.03em; color: #a84f00; }
+    .seed-copy h2 { margin-top: calc(var(--u) * .9); font-size: calc(var(--u) * 3.3); font-weight: 800; line-height: 1.28; letter-spacing: -.04em; word-break: keep-all; }
+    .seed-copy .desc { margin-top: calc(var(--u) * 1.6); color: #2b3f45; font-size: calc(var(--u) * 1.28); line-height: 1.62; word-break: keep-all; }
+    .seed .spec div { border-top-color: rgba(20,38,43,.24); }
 
     /* ---------- BITPICK (bitpickgames.com look: black, lime, pixel type) ---------- */
-    .bp { --lime: #c6ff00; --amber: #ffb800; --px: Silkscreen, Galmuri11, "Noto Sans KR", monospace; --kr-px: Galmuri11, Silkscreen, monospace; --sm: "Space Mono", Galmuri9, ui-monospace, monospace; border-color: rgba(198,255,0,.18); background: #000; }
+    .bp { --lime: #c6ff00; --amber: #ffb800; --px: Silkscreen, Galmuri11, "Noto Sans KR", monospace; --kr-px: Galmuri11, Silkscreen, monospace; --sm: "Space Mono", Galmuri9, ui-monospace, monospace; border-color: rgba(198,255,0,.18); --muted: rgba(255,255,255,.62); background: #000; }
     .bp::before { opacity: 1; background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.028) 0 1px, transparent 1px 3px); }
     .bp::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient(ellipse 55% 45% at 22% 18%, rgba(198,255,0,.10), transparent 70%), linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: auto, 1.6cqi 1.6cqi, 1.6cqi 1.6cqi; -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.35) 60%, transparent 100%); mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.35) 60%, transparent 100%); }
     .bp .slide-inner::before { background: linear-gradient(90deg, transparent, rgba(198,255,0,.25) 15%, rgba(198,255,0,.25) 85%, transparent); }
-    .bp .page-no { color: rgba(255,255,255,.36); font-family: var(--sm); }
-    .bp-sec { display: flex; align-items: center; gap: calc(var(--u) * 1.2); color: rgba(255,255,255,.36); font-family: var(--sm); font-size: calc(var(--u) * .86); letter-spacing: .12em; }
+    .bp .page-no { color: rgba(255,255,255,.6); font-family: var(--sm); }
+    .bp-sec { display: flex; align-items: center; gap: calc(var(--u) * 1.2); color: rgba(255,255,255,.6); font-family: var(--sm); font-size: calc(var(--u) * 1.05); letter-spacing: .12em; }
     .bp-sec b { color: var(--lime); font-weight: 700; }
     .bp-sec i { width: calc(var(--u) * 2.8); height: 1px; background: rgba(255,255,255,.3); }
     .bp-sec span { color: #fff; font-family: var(--kr-px); letter-spacing: .04em; }
-    .bp-hero { display: grid; grid-template-columns: 57fr 43fr; gap: calc(var(--u) * 4); align-items: end; margin-top: calc(var(--u) * 1.8); }
+    .bp-hero { display: grid; grid-template-columns: 57fr 43fr; gap: calc(var(--u) * 4); align-items: end; margin-top: calc(var(--u) * 1.2); }
     .bp-bits { display: flex; align-items: flex-start; gap: calc(var(--u) * .55); }
     .bp-bits span { width: calc(var(--u) * 1.8); height: calc(var(--u) * 1.8); display: grid; place-items: center; border: 1px solid rgba(255,255,255,.22); color: rgba(255,255,255,.5); font-family: var(--px); font-size: calc(var(--u) * .9); }
     .bp-bits span.on { position: relative; border-color: var(--lime); background: var(--lime); color: #000; box-shadow: 0 0 calc(var(--u) * 1.6) rgba(198,255,0,.5); }
     .bp-bits span.on::after { content: "PICK"; position: absolute; top: calc(100% + var(--u) * .4); color: var(--lime); font-size: calc(var(--u) * .62); letter-spacing: .1em; }
-    .bp-code { margin-top: calc(var(--u) * 1.3); color: rgba(255,255,255,.36); font-family: var(--sm); font-size: calc(var(--u) * .82); }
+    .bp-code { margin-top: calc(var(--u) * 1.3); color: rgba(255,255,255,.6); font-family: var(--sm); font-size: calc(var(--u) * .95); }
     .bp-code em { color: var(--lime); font-style: normal; }
     .bp-logo { display: flex; align-items: center; gap: calc(var(--u) * 1.4); margin-top: calc(var(--u) * 1.3); }
     .bp-mark { position: relative; flex: none; width: calc(var(--u) * 3.8); height: calc(var(--u) * 3.8); border-left: calc(var(--u) * .95) solid #fff; border-bottom: calc(var(--u) * .95) solid #fff; }
@@ -188,42 +196,42 @@
     @keyframes bp-blink { 50% { opacity: 0; } }
     .bp-tag { margin-top: calc(var(--u) * 1.4); font-family: var(--kr-px); font-size: calc(var(--u) * 1.7); line-height: 1.3; }
     .bp-tag em { color: var(--lime); font-style: normal; }
-    .bp-sub { margin-top: calc(var(--u) * .7); color: rgba(255,255,255,.62); font-size: calc(var(--u) * 1.08); line-height: 1.6; }
+    .bp-sub { margin-top: calc(var(--u) * .7); color: rgba(255,255,255,.62); font-size: calc(var(--u) * 1.2); line-height: 1.6; word-break: keep-all; }
     .bp-rules { border-top: 1px solid rgba(255,255,255,.14); }
     .bp-rules h3 { padding: calc(var(--u) * .9) 0 calc(var(--u) * .7); color: #fff; font-family: var(--px); font-size: calc(var(--u) * 1.05); font-weight: 700; letter-spacing: .06em; }
     .bp-rules h3 em { color: var(--lime); font-style: normal; }
     .bp-rules ol { margin: 0; padding: 0; list-style: none; }
     .bp-rules li { display: grid; grid-template-columns: calc(var(--u) * 3) 1fr; gap: calc(var(--u) * .6); align-items: baseline; padding: calc(var(--u) * .5) 0; border-top: 1px solid rgba(255,255,255,.08); }
-    .bp-rules li span { color: rgba(255,255,255,.36); font-family: var(--px); font-size: calc(var(--u) * 1.05); }
+    .bp-rules li span { color: rgba(255,255,255,.6); font-family: var(--px); font-size: calc(var(--u) * 1.05); }
     .bp-rules li b { font-family: var(--kr-px); font-size: calc(var(--u) * 1.15); font-weight: 400; }
-    .bp-rules li small { margin-left: calc(var(--u) * .7); color: rgba(255,255,255,.45); font-size: calc(var(--u) * .86); }
-    .bp .detail-copy .desc { margin-top: calc(var(--u) * 1); color: rgba(255,255,255,.62); font-size: calc(var(--u) * 1.12); line-height: 1.65; word-break: keep-all; }
-    .bp-chip { display: inline-flex; align-items: center; gap: calc(var(--u) * .6); width: fit-content; margin-top: calc(var(--u) * 2.2); border: 2px solid var(--lime); padding: calc(var(--u) * .35) calc(var(--u) * .8); color: var(--lime); font-family: var(--sm); font-size: calc(var(--u) * .78); font-weight: 700; letter-spacing: .12em; }
+    .bp-rules li small { margin-left: calc(var(--u) * .7); color: rgba(255,255,255,.62); font-size: calc(var(--u) * 1); }
+    .bp .detail-copy .desc { margin-top: calc(var(--u) * 1); color: rgba(255,255,255,.76); font-size: calc(var(--u) * 1.24); line-height: 1.65; word-break: keep-all; }
+    .bp-chip { display: inline-flex; align-items: center; gap: calc(var(--u) * .6); width: fit-content; margin-top: calc(var(--u) * 2.2); border: 2px solid var(--lime); padding: calc(var(--u) * .35) calc(var(--u) * .8); color: var(--lime); font-family: var(--sm); font-size: calc(var(--u) * .95); font-weight: 700; letter-spacing: .02em; }
     .bp-chip i { width: calc(var(--u) * .55); height: calc(var(--u) * .55); background: var(--lime); animation: bp-blink 1s steps(1) infinite; }
     .bp-name { margin-top: calc(var(--u) * 1.4); font-family: var(--px); font-size: calc(var(--u) * 3.5); font-weight: 700; line-height: 1; letter-spacing: .02em; text-shadow: calc(var(--u) * .28) calc(var(--u) * .28) 0 rgba(255,255,255,.18); }
-    .bp-genre { margin-top: calc(var(--u) * .9); color: var(--lime); font-family: var(--sm); font-size: calc(var(--u) * .84); letter-spacing: .12em; }
+    .bp-genre { margin-top: calc(var(--u) * .9); color: var(--lime); font-family: var(--sm); font-size: calc(var(--u) * 1); letter-spacing: .12em; }
     .bp-tagline { margin-top: calc(var(--u) * 1.8); font-family: var(--kr-px); font-size: calc(var(--u) * 1.6); line-height: 1.35; }
     .bp-tagline em { color: var(--lime); font-style: normal; }
     .bp .spec div { border-top-color: rgba(255,255,255,.14); }
-    .bp .spec span { color: rgba(255,255,255,.36); font-family: var(--sm); letter-spacing: .12em; }
+    .bp .spec span { color: rgba(255,255,255,.6); font-family: var(--kr-px); }
     .bp .spec b { font-family: var(--kr-px); font-weight: 400; }
     .bp-media { gap: calc(var(--u) * 1.5); padding: 0 calc(var(--u) * .5) calc(var(--u) * .5) 0; }
     .bp-media .shot { border: 2px solid rgba(255,255,255,.85); border-radius: 0; box-shadow: calc(var(--u) * .45) calc(var(--u) * .45) 0 #fff; }
     .bp-media .shot.main { box-shadow: calc(var(--u) * .5) calc(var(--u) * .5) 0 var(--lime); }
     .bp-media.alt .shot.main { box-shadow: calc(var(--u) * .5) calc(var(--u) * .5) 0 var(--amber); }
-    .bp-games { display: grid; grid-template-columns: repeat(2, 1fr); gap: calc(var(--u) * 1.8); margin-top: auto; padding-top: calc(var(--u) * 2.2); padding-right: calc(var(--u) * .45); }
+    .bp-games { display: grid; grid-template-columns: repeat(2, 1fr); gap: calc(var(--u) * 1.8); margin: auto 0 calc(var(--u) * 1.9); padding-top: calc(var(--u) * 1.4); padding-right: calc(var(--u) * .45); }
     .bp-game { position: relative; border: 2px solid rgba(255,255,255,.85); background: #050505; box-shadow: calc(var(--u) * .45) calc(var(--u) * .45) 0 var(--lime); }
     .bp-game:nth-child(2) { box-shadow: calc(var(--u) * .45) calc(var(--u) * .45) 0 var(--amber); }
     .bp-game:nth-child(3) { box-shadow: calc(var(--u) * .45) calc(var(--u) * .45) 0 #fff; }
-    .bp-game-top { display: flex; justify-content: space-between; align-items: center; padding: calc(var(--u) * .5) calc(var(--u) * .9); border-bottom: 2px solid rgba(255,255,255,.85); font-family: var(--sm); font-size: calc(var(--u) * .74); letter-spacing: .1em; }
+    .bp-game-top { display: flex; justify-content: space-between; align-items: center; padding: calc(var(--u) * .5) calc(var(--u) * .9); border-bottom: 2px solid rgba(255,255,255,.85); font-family: var(--sm); font-size: calc(var(--u) * .95); letter-spacing: .1em; }
     .bp-game-top span { color: rgba(255,255,255,.5); }
     .bp-game-top b { color: var(--lime); font-weight: 700; }
-    .bp-game img { aspect-ratio: 16/4.6; object-fit: cover; image-rendering: auto; border-bottom: 2px solid rgba(255,255,255,.85); }
+    .bp-game img { aspect-ratio: 16/4.1; object-fit: cover; image-rendering: auto; border-bottom: 2px solid rgba(255,255,255,.85); }
     .bp-game-body { padding: calc(var(--u) * .9) calc(var(--u) * 1.1) calc(var(--u) * 1.1); }
     .bp-game-body h4 { margin: 0; font-family: var(--px); font-size: calc(var(--u) * 1.45); font-weight: 700; letter-spacing: .02em; }
-    .bp-game-body p { margin-top: calc(var(--u) * .4); color: rgba(255,255,255,.62); font-size: calc(var(--u) * .98); word-break: keep-all; }
+    .bp-game-body p { margin-top: calc(var(--u) * .4); color: rgba(255,255,255,.62); font-size: calc(var(--u) * 1.12); word-break: keep-all; }
     .bp-chips { display: flex; flex-wrap: wrap; gap: calc(var(--u) * .4); margin-top: calc(var(--u) * .7); }
-    .bp-chips span { border: 1px solid rgba(255,255,255,.3); padding: calc(var(--u) * .15) calc(var(--u) * .5); color: rgba(255,255,255,.7); font-family: var(--sm); font-size: calc(var(--u) * .68); letter-spacing: .08em; }
+    .bp-chips span { border: 1px solid rgba(255,255,255,.3); padding: calc(var(--u) * .15) calc(var(--u) * .5); color: rgba(255,255,255,.7); font-family: var(--sm); font-size: calc(var(--u) * .8); letter-spacing: .08em; }
 
 
     /* ---------- history ---------- */
@@ -235,46 +243,52 @@
     .tl-item::before { content: ""; position: absolute; left: calc(var(--u) * .5); width: 1px; height: calc(var(--u) * 1.6); background: var(--line); }
     .tl-item.up::before { bottom: 0; }
     .tl-item.down::before { top: 0; }
-    .tl-dot { grid-row: 2; align-self: center; width: calc(var(--u) * 1); height: calc(var(--u) * 1); border-radius: 50%; background: #4a4a4a; }
+    .tl-dot { grid-row: 2; align-self: center; width: calc(var(--u) * 1); height: calc(var(--u) * 1); border-radius: 50%; background: #7a7a7a; }
     .tl-dot.hot { background: #fff; box-shadow: 0 0 calc(var(--u) * 1.2) rgba(255,255,255,.55); }
-    .tl-item time { display: block; color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .86); letter-spacing: .1em; }
-    .tl-item b { display: block; margin-top: calc(var(--u) * .55); font-size: calc(var(--u) * 1.22); font-weight: 800; line-height: 1.3; word-break: keep-all; }
-    .tl-item .amt { display: block; margin-top: calc(var(--u) * .45); color: var(--muted); font-size: calc(var(--u) * .9); }
-    .tl-item .amt strong { margin-left: calc(var(--u) * .3); font-family: var(--display); font-size: calc(var(--u) * 1.75); font-weight: 900; letter-spacing: -.03em; }
-    .tl-item small { display: block; margin-top: calc(var(--u) * .3); color: var(--dim); font-size: calc(var(--u) * .86); }
+    .tl-item time { display: block; color: var(--muted); font-size: calc(var(--u) * 1.08); font-weight: 600; font-variant-numeric: tabular-nums; }
+    .tl-item b { display: block; margin-top: calc(var(--u) * .55); font-size: calc(var(--u) * 1.36); font-weight: 800; line-height: 1.3; word-break: keep-all; }
+    .tl-item .amt { display: block; margin-top: calc(var(--u) * .45); color: var(--muted); font-size: calc(var(--u) * 1.05); }
+    .tl-item .amt strong { margin-left: calc(var(--u) * .3); font-family: var(--display); font-size: calc(var(--u) * 1.9); font-weight: 900; letter-spacing: -.03em; }
+    .tl-item small { display: block; margin-top: calc(var(--u) * .3); color: var(--dim); font-size: calc(var(--u) * 1.02); }
 
     /* ---------- results ---------- */
-    .results { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 1.7); margin-top: calc(var(--u) * 3.6); }
-    .result { padding: calc(var(--u) * 2.2) calc(var(--u) * 2.4) calc(var(--u) * 2.4); }
-    .result .num { font-family: var(--display); font-size: calc(var(--u) * 4.8); font-weight: 900; line-height: 1; letter-spacing: -.05em; }
-    .result .num small { margin-left: calc(var(--u) * .5); font-family: var(--sans); font-size: calc(var(--u) * 1.8); font-weight: 800; letter-spacing: -.02em; }
-    .result b { display: block; margin-top: calc(var(--u) * 1.6); font-size: calc(var(--u) * 1.45); font-weight: 800; }
-    .result p { margin-top: calc(var(--u) * .5); color: var(--muted); font-size: calc(var(--u) * 1.1); }
+    .results { flex: 1; min-height: 0; display: grid; grid-template-columns: 48fr 52fr; gap: calc(var(--u) * 4); margin: calc(var(--u) * 2.6) 0 calc(var(--u) * 1.6); }
+    .num { font-family: var(--display); font-weight: 900; line-height: 1; letter-spacing: -.05em; white-space: nowrap; }
+    .num small { margin-left: calc(var(--u) * .3); font-family: var(--sans); font-size: .42em; font-weight: 800; letter-spacing: -.02em; }
+    .result-main { min-height: 0; display: flex; flex-direction: column; }
+    .result-main .shot { flex: 1; min-height: 0; position: relative; }
+    .result-main .shot img { position: absolute; inset: 0; }
+    .result-main .num { margin-top: calc(var(--u) * 2); font-size: calc(var(--u) * 6.4); }
+    .result-main b, .result-list b { display: block; font-size: calc(var(--u) * 1.55); font-weight: 800; letter-spacing: -.02em; word-break: keep-all; }
+    .result-main b { margin-top: calc(var(--u) * 1); }
+    .result-main p, .result-list p { margin-top: calc(var(--u) * .4); color: var(--muted); font-size: calc(var(--u) * 1.2); word-break: keep-all; }
+    .result-list { display: grid; grid-template-rows: repeat(3, 1fr); }
+    .result-list li { display: grid; grid-template-columns: calc(var(--u) * 17) 1fr; align-items: center; border-top: 1px solid var(--line-strong); }
+    .result-list .num { font-size: calc(var(--u) * 4.2); }
 
     /* ---------- roadmap ---------- */
     .roadmap { margin-top: calc(var(--u) * 2.4); border: 1px solid var(--line); border-radius: calc(var(--u) * .9); overflow: hidden; background: var(--card); }
-    .rm-row { display: grid; grid-template-columns: calc(var(--u) * 17) 1fr; }
+    .rm-row { display: grid; grid-template-columns: calc(var(--u) * 24) 1fr; }
     .rm-row + .rm-row { border-top: 1px solid rgba(255,255,255,.07); }
     .rm-row.group-start { border-top-color: var(--line-strong); }
-    .rm-label { display: flex; flex-direction: column; justify-content: center; padding: 0 calc(var(--u) * 1.4); min-height: calc(var(--u) * 3.3); border-right: 1px solid var(--line); }
-    .rm-label span { color: var(--dim); font-family: var(--mono); font-size: calc(var(--u) * .62); letter-spacing: .16em; }
-    .rm-label b { font-family: var(--display); font-size: calc(var(--u) * 1.02); font-weight: 800; letter-spacing: -.01em; }
+    .rm-label { display: flex; justify-content: space-between; align-items: center; gap: calc(var(--u) * 1); padding: 0 calc(var(--u) * 1.4); min-height: calc(var(--u) * 3.3); border-right: 1px solid var(--line); }
+    .rm-label span { color: var(--muted); font-size: calc(var(--u) * .95); font-weight: 600; }
+    .rm-label b { font-family: var(--display); font-size: calc(var(--u) * 1.12); font-weight: 800; letter-spacing: -.01em; }
     .rm-track { position: relative; display: grid; grid-template-columns: repeat(12, 1fr); align-items: center; padding: 0 calc(var(--u) * .2); background-image: linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: calc(100% / 12) 100%; }
-    .rm-head .rm-label { min-height: calc(var(--u) * 2.6); color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .74); letter-spacing: .16em; }
-    .rm-head .rm-track span { color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .74); text-align: center; }
-    .ev { grid-row: 1; margin: 0 calc(var(--u) * .25); padding: calc(var(--u) * .38) calc(var(--u) * .6); border: 1px solid var(--line-strong); border-radius: calc(var(--u) * .4); color: var(--soft); font-size: calc(var(--u) * .84); font-weight: 600; line-height: 1.2; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .ev.release { border-color: #fff; background: #f2f2f2; color: #0a0a0a; font-weight: 800; }
-    .ev.tbd { border-style: dashed; color: var(--muted); background: transparent; }
-    .ev.go { border-color: rgba(255,255,255,.85); background: rgba(255,255,255,.1); color: #fff; font-weight: 700; }
-    .halves .rm-track { background-size: 50% 100%; }
-    .halves .rm-row:not(.rm-head) .rm-label { min-height: calc(var(--u) * 3.9); }
-    .halves .rm-head .rm-track span { color: var(--ink); }
-    .ev.soft { border-color: var(--line); background: rgba(255,255,255,.04); }
+    .rm-head .rm-label { min-height: calc(var(--u) * 2.6); color: var(--muted); font-size: calc(var(--u) * 1.05); font-weight: 600; }
+    .rm-head .rm-track span { color: var(--muted); font-size: calc(var(--u) * 1.1); font-weight: 700; text-align: center; }
+    .ev { grid-row: 1; margin: 0 calc(var(--u) * .25); padding: calc(var(--u) * .38) calc(var(--u) * .6); border: 1px solid var(--line-strong); border-radius: calc(var(--u) * .4); color: var(--soft); font-size: calc(var(--u) * 1.08); font-weight: 600; line-height: 1.2; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ev em { font-style: normal; }
+    .ev.go { border-color: rgba(255,255,255,.85); background: #2a2a2a; color: #fff; font-weight: 700; }
+    .ev.lime { border-color: #c6ff00; background: #28300f; }
+    .quarters .rm-track { background-size: 25% 100%; }
+    .quarters .rm-row:not(.rm-head) .rm-label { min-height: calc(var(--u) * 3.45); }
+    .quarters .rm-head .rm-track span { color: var(--ink); }
     .plan-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 1.2); margin-top: calc(var(--u) * 1.8); }
     .plan-card { padding: calc(var(--u) * 1.3) calc(var(--u) * 1.6); }
-    .plan-card span { color: var(--muted); font-family: var(--mono); font-size: calc(var(--u) * .74); letter-spacing: .18em; }
-    .plan-card b { display: block; margin-top: calc(var(--u) * .7); font-size: calc(var(--u) * 1.3); font-weight: 800; line-height: 1.3; word-break: keep-all; }
-    .plan-card p { margin-top: calc(var(--u) * .35); color: var(--muted); font-size: calc(var(--u) * .95); }
+    .plan-card span { color: var(--muted); font-size: calc(var(--u) * 1.02); font-weight: 600; }
+    .plan-card b { display: block; margin-top: calc(var(--u) * .45); font-size: calc(var(--u) * 1.3); font-weight: 800; line-height: 1.3; word-break: keep-all; }
+    .plan-card p { margin-top: calc(var(--u) * .35); color: var(--muted); font-size: calc(var(--u) * 1.12); }
 
     /* ---------- video slides ---------- */
     .slide[data-media] { padding: 0; }
@@ -297,25 +311,41 @@
       .slide-inner::before { left: 20px; right: 20px; top: 34px; }
       .page-no { right: 20px; bottom: 18px; }
       .wordmark { font-size: 76px; }
-      .facts-row, .pillars, .founder, .detail, .lineup, .results, .plan-cards { grid-template-columns: 1fr; }
-      .facts-row { grid-template-columns: 1fr; }
+      .pillars, .founder, .detail, .lu, .results, .plan-cards { grid-template-columns: 1fr; }
+      .slide { grid-template-columns: minmax(0, 1fr); }
+      .metrics { grid-template-columns: 1fr 1fr; gap: 24px 16px; margin-top: 32px; }
+      .metrics b { font-size: 32px; }
+      .metrics span { font-size: 13px; }
+      .lu-grid { grid-template-rows: none; }
+      .lu-art { flex: none; aspect-ratio: 16/9; }
+      .lu-card.tall .lu-art { aspect-ratio: 1; }
+      .lu-grid .lu-name span { display: none; }
+      .result-main .shot { flex: none; aspect-ratio: 16/9; }
+      .result-list li { grid-template-columns: 1fr; gap: 8px; padding: 18px 0; }
+      .seed-stage { position: relative; right: auto; order: -1; flex: none; width: 100%; aspect-ratio: 1.1; }
+      .seed-stage i { top: 0; font-size: 39vw; }
+      .seed-stage img { bottom: 0; width: 88%; height: auto; }
+      .seed-copy { width: 100%; margin-top: 28px; }
+      .seed-tier { margin-top: 14px; }
+      .seed-copy .spec { margin-top: 24px; }
       .org-top { flex-direction: column; align-items: flex-start; }
       .org-count div { text-align: left; }
       .brands { grid-template-columns: 1fr; }
-      .org-titles { grid-template-columns: 1fr 1fr; }
-      .studio-head { flex-direction: column; align-items: flex-start; }
-      .studio-head .motto { text-align: left; }
+      .brand-attrs { margin-top: 24px; }
       .detail-copy .spec { margin-top: 18px; }
       .media { order: -1; }
       .timeline { display: flex; flex-direction: column; gap: 14px; }
       .timeline::before, .tl-dot, .tl-item::before { display: none; }
       .tl-item, .tl-item.up, .tl-item.down { width: auto; padding: 0 0 0 14px; border-left: 1px solid var(--line-strong); }
-      .roadmap { overflow-x: auto; }
-      .rm-row { min-width: 760px; }
+      .rm-row { grid-template-columns: 140px minmax(0, 1fr); }
+      .rm-label { padding: 0 8px 0 12px; }
+      .rm-label b { font-size: 10.5px; }
+      .rm-label span, .ev em { display: none; }
+      .ev { margin: 0 2px; padding: 4px 0; font-size: 10.5px; letter-spacing: -.03em; }
       .slide[data-media] .frame { aspect-ratio: 16/9; min-height: 0; }
       .bp-hero, .bp-games { grid-template-columns: 1fr; }
       .bp-word { font-size: 46px; }
-      .bp-games { margin-top: 20px; }
+      .bp-games { margin: 20px 0 24px; }
       .deck-nav { display: none; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -324,7 +354,7 @@
 <body>
   <nav class="deck-nav" aria-label="챕터 바로가기"></nav>
 
-  <!-- 01 · cover -->
+  <!-- cover -->
   <section class="slide" data-chapter="company" aria-label="표지">
     <div class="frame grid-bg bare">
       <div class="slide-inner">
@@ -334,41 +364,41 @@
           <p>작은 아이디어와 이야기로 새로운 경험을 만듭니다.</p>
           <div class="cover-rule"></div>
           <div class="cover-meta">
-            <span class="mono">Company Profile · 2026.12</span>
+            <span class="mono">Investor Relations · 2026.12</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 02 · company -->
+  <!-- company -->
   <section class="slide" data-chapter="company" aria-label="회사 소개">
     <div class="frame">
       <div class="slide-inner">
-        <div class="sec"><b>01</b><i></i>Company</div>
-        <h2 class="title">회사 소개</h2>
-        <p class="lead">WINDUP은 패키지 게임을 개발해 Steam에서 전 세계에 판매하는 게임 회사입니다. 직업을 손으로 익히는 시뮬레이션 × 어드벤처 WINDUP, 좋은 아이디어 하나로 만드는 작은 게임 BITPICK. 두 브랜드로 게임을 만듭니다.</p>
-        <div class="facts-row">
-          <div class="fact-cell"><span>FOUNDED</span><b>2026년 4월</b></div>
-          <div class="fact-cell"><span>BUSINESS</span><b>게임 개발, 퍼블리싱</b></div>
-          <div class="fact-cell"><span>EXPORT</span><b>해외 매출 100%</b></div>
+        <div class="sec">회사</div>
+        <h2 class="title">창업 7개월 만에 첫 게임을 전 세계에 판매했습니다</h2>
+        <p class="lead">WINDUP은 2026년 4월에 창업한 게임 회사입니다. 패키지 게임을 직접 개발하고 퍼블리싱해 Steam에서 전 세계에 판매합니다. 2026년 11월 첫 게임 BOB LOGISTICS를 출시했고, 2027년에는 6종을 더 출시합니다.</p>
+        <div class="metrics">
+          <div><b class="silver">$40,000+</b><span>첫 게임 출시 한 달 매출</span></div>
+          <div><b class="silver">8,000<small>장+</small></b><span>출시 한 달 판매량</span></div>
+          <div><b class="silver">100<small>%</small></b><span>해외 매출 비중</span></div>
         </div>
         <div class="pillars">
-          <div class="pillar card"><span>DEVELOP</span><b>자체 개발</b><p>게임 기획, 아트, 프로그래밍</p></div>
-          <div class="pillar card"><span>PUBLISH</span><b>자체 퍼블리싱</b><p>홍보, 마케팅, Steam 출시</p></div>
-          <div class="pillar card"><span>REVENUE</span><b>패키지 판매</b><p>Steam 글로벌 판매 수익</p></div>
+          <div class="pillar"><b>자체 개발</b><p>게임 기획, 아트, 프로그래밍</p></div>
+          <div class="pillar"><b>자체 퍼블리싱</b><p>홍보, 마케팅, Steam 출시</p></div>
+          <div class="pillar"><b>패키지 판매</b><p>Steam 글로벌 판매 수익</p></div>
         </div>
         <span class="page-no"></span>
       </div>
     </div>
   </section>
 
-  <!-- 03 · founder -->
+  <!-- founder -->
   <section class="slide" data-chapter="company" aria-label="대표자 소개">
     <div class="frame">
       <div class="slide-inner">
-        <div class="sec"><b>02</b><i></i>Founder</div>
-        <h2 class="title">대표자 소개</h2>
+        <div class="sec">대표자</div>
+        <h2 class="title">기획부터 출시까지 직접 해낸 대표</h2>
         <div class="founder">
           <div>
             <div class="founder-name silver">배주형</div>
@@ -379,14 +409,14 @@
             </div>
           </div>
           <div class="cv">
-            <h3>CAREER</h3>
+            <h3>경력</h3>
             <ul>
-              <li><b>WINDUP 대표</b><span>2026–NOW</span></li>
+              <li><b>WINDUP 대표</b><span>2026–현재</span></li>
               <li><b>크래프톤 드림모션 스튜디오 게임 기획자</b><span>2024–2026</span></li>
               <li><b>KEA 가상증강현실 전문인력사업단 연구원</b><span>2021–2023</span></li>
               <li><b>리틀송뮤직 모션그래픽 디자이너</b><span>2019–2020</span></li>
             </ul>
-            <h3>EDUCATION</h3>
+            <h3>학력</h3>
             <ul>
               <li><b>서강대학교 일반대학원 Art&amp;Technology 박사과정</b><span>재학</span></li>
               <li><b>서강대학교 일반대학원 Art&amp;Technology 예술공학 석사</b><span>졸업</span></li>
@@ -399,45 +429,65 @@
     </div>
   </section>
 
-  <!-- 04 · structure -->
+  <!-- structure -->
   <section class="slide" data-chapter="company" aria-label="두 개의 브랜드">
     <div class="frame">
       <div class="slide-inner">
-        <div class="sec"><b>03</b><i></i>Brands</div>
+        <div class="sec">브랜드</div>
         <div class="org-top">
           <h2 class="title">하나의 회사, 두 개의 브랜드</h2>
           <div class="org-count">
-            <div><b class="silver">2</b><span>BRANDS</span></div>
-            <div><b class="silver">6</b><span>TITLES</span></div>
+            <div><b class="silver">2</b><span>브랜드</span></div>
+            <div><b class="silver">7</b><span>타이틀</span></div>
           </div>
         </div>
         <div class="brands">
           <article class="brand card">
-            <div class="brand-head"><span class="kicker">BRAND 01 · SIMULATION × ADVENTURE</span><b class="silver">WINDUP</b><p class="brand-line">손으로 익힌 일이 이야기를 연다</p></div>
-            <p class="brand-desc">현실의 직업을 손으로 직접 해 보는 시뮬레이션에, 그 기술로 풀어 가는 이야기를 더합니다. 창고 인턴, 국가 열쇠공, 섬의 화가, 우주 청소부처럼 플레이어가 하나의 일을 익히며 세계의 비밀에 다가갑니다.</p>
+            <div class="brand-head"><span class="kicker">시뮬레이션 × 어드벤처</span><b class="silver">WINDUP</b><p class="brand-line">손으로 익힌 일이 이야기를 연다</p></div>
+            <p class="brand-desc">현실의 직업을 손으로 직접 해 보는 시뮬레이션에, 그 기술로 풀어 가는 이야기를 더합니다. 창고 인턴, 국가 열쇠공, 섬의 화가, 씨앗 배달부, 우주 청소부처럼 플레이어가 하나의 일을 익히며 세계의 비밀에 다가갑니다.</p>
             <dl class="brand-attrs">
-              <div><dt>PLAY</dt><dd>직업을 손으로 익히는 1인칭 3D</dd></div>
-              <div><dt>MAKE</dt><dd>깊이 있게, 오래 다듬는 대표작</dd></div>
+              <div><dt>재미</dt><dd>직업을 손으로 익히는 3D 플레이</dd></div>
+              <div><dt>제작 방식</dt><dd>깊이 있게, 오래 다듬는 대표작</dd></div>
             </dl>
-            <ul class="org-titles">
-              <li class="org-title"><img src="assets/windup/bob-key.jpg" alt=""><b>BOB LOGISTICS</b><small class="live"><i></i>2026.11 출시</small></li>
-              <li class="org-title"><img src="assets/omg/omg-key.jpg" alt=""><b>OMG: OH MY GRAVITY</b><small><i></i>2027 하반기</small></li>
-              <li class="org-title"><img src="assets/windup/keydept-key.jpg" alt=""><b>KEY DEPARTMENT</b><small><i></i>2027 상반기</small></li>
-              <li class="org-title"><img src="assets/bitpick/palettia-key.jpg" alt=""><b>PALETTIA</b><small><i></i>2027 상반기</small></li>
-            </ul>
           </article>
           <article class="brand bitpick card">
-            <div class="brand-head"><span class="kicker">BRAND 02 · SMALL GAMES</span><b>BITPICK</b><p class="brand-line">작은 게임. 좋은 아이디어 하나.</p></div>
+            <div class="brand-head"><span class="kicker">작은 게임</span><b>BITPICK</b><p class="brand-line">작은 게임. 좋은 아이디어 하나.</p></div>
             <p class="brand-desc">한 문장으로 설명되는 아이디어 하나를 골라, 그 재미가 가장 선명하게 전달되는 크기로 만듭니다. 범위는 작게, 완성도는 끝까지, 출시는 빠르게 자주.</p>
             <dl class="brand-attrs">
-              <div><dt>PLAY</dt><dd>바로 이해되는 하나의 핵심 재미</dd></div>
-              <div><dt>MAKE</dt><dd>작게, 빠르게, 자주 출시</dd></div>
+              <div><dt>재미</dt><dd>바로 이해되는 하나의 핵심 재미</dd></div>
+              <div><dt>제작 방식</dt><dd>작게, 빠르게, 자주 출시</dd></div>
             </dl>
-            <ul class="org-titles">
-              <li class="org-title"><img src="assets/bitpick/panplease-key.jpg" alt=""><b>PAN, PLEASE!</b><small><i></i>2027 상반기</small></li>
-              <li class="org-title"><img src="assets/bitpick/festisle-key.jpg" alt=""><b>FESTISLE</b><small><i></i>2027 상반기</small></li>
-            </ul>
           </article>
+        </div>
+        <span class="page-no"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2027 lineup -->
+  <section class="slide" data-chapter="company" aria-label="2027 라인업">
+    <div class="frame">
+      <div class="slide-inner">
+        <div class="sec">라인업</div>
+        <h2 class="title">2027 라인업, 신작 6종</h2>
+        <div class="lu">
+          <div class="lu-col">
+            <h3>상반기<span>4종 출시</span></h3>
+            <div class="lu-grid">
+              <article class="lu-card"><div class="lu-art"><img src="assets/windup/keydept-key.jpg" alt="KEY DEPARTMENT 키아트"></div><div class="lu-name"><b>KEY DEPARTMENT</b><span>WINDUP</span></div><p>3D 시뮬레이션</p></article>
+              <article class="lu-card"><div class="lu-art"><img src="assets/bitpick/palettia-key.jpg" alt="PALETTIA 키아트"></div><div class="lu-name"><b>PALETTIA</b><span>WINDUP</span></div><p>그림 어드벤처</p></article>
+              <article class="lu-card"><div class="lu-art"><img src="assets/bitpick/panplease-key.jpg" alt="PAN, PLEASE! 키아트"></div><div class="lu-name"><b>PAN, PLEASE!</b><span class="lime">BITPICK</span></div><p>리듬 요리</p></article>
+              <article class="lu-card"><div class="lu-art"><img src="assets/bitpick/festisle-key.jpg" alt="FESTISLE 키아트"></div><div class="lu-name"><b>FESTISLE</b><span class="lime">BITPICK</span></div><p>3D 시뮬레이션</p></article>
+            </div>
+          </div>
+          <div class="lu-col">
+            <h3>3분기</h3>
+            <article class="lu-card tall"><div class="lu-art seed-art portrait"><i aria-hidden="true">SEED</i><img src="assets/windup/seed-cast.webp" alt="SEED의 주인공 미라와 로봇 007"></div><div class="lu-name"><b>SEED</b><span>WINDUP</span></div><p>A~AAA 어드벤처 게임</p><p>나를 잊은 로봇 친구를 되찾는 이야기</p></article>
+          </div>
+          <div class="lu-col">
+            <h3>4분기</h3>
+            <article class="lu-card tall"><div class="lu-art fade"><img src="assets/omg/omg-key.jpg" alt="OMG: Oh My Gravity 키아트"></div><div class="lu-name"><b>OMG</b><span>WINDUP</span></div><p>온라인 협동 물리 퍼즐</p><p>쓰레기도, 동료도, 당신도 끌려간다</p></article>
+          </div>
         </div>
         <span class="page-no"></span>
       </div>
@@ -450,17 +500,17 @@
       <div class="slide-inner">
         <div class="detail">
           <div class="detail-copy">
-            <div class="sec"><b>04</b><i></i>Released &amp; Public · WINDUP</div>
-            <span class="pill solid">Released · Steam · 2026.11.02</span>
+            <div class="sec">출시작 · WINDUP</div>
+            <span class="pill solid">2026.11.02 Steam 출시</span>
             <h2 class="game-name silver">BOB LOGISTICS</h2>
-            <div class="game-sub">First-person Warehouse Simulation</div>
+            <div class="game-sub">1인칭 창고 물류 시뮬레이션</div>
             <div class="tagline">인턴의 첫 출근, 창고에서 시작된다</div>
             <p class="desc">주문서를 확인하고, 맞는 물건을 찾아 포장해 내보내는 1인칭 창고 물류 시뮬레이션. 인턴에서 디렉터까지 승진할수록 회사의 새로운 구역과 숨겨진 이야기가 드러납니다.</p>
             <div class="spec">
-              <div><span>FIRST MONTH</span><b>$40K+ 매출</b></div>
-              <div><span>SALES</span><b>8,000장+ 판매</b></div>
-              <div><span>STEAM REVIEWS</span><b>매우 긍정적</b></div>
-              <div><span>OVERSEAS</span><b>해외 매출 100%</b></div>
+              <div><span>출시 첫 달</span><b>$40K+ 매출</b></div>
+              <div><span>판매량</span><b>8,000장+ 판매</b></div>
+              <div><span>Steam 평가</span><b>매우 긍정적</b></div>
+              <div><span>해외 비중</span><b>해외 매출 100%</b></div>
             </div>
           </div>
           <div class="media">
@@ -478,57 +528,23 @@
     <div class="frame"><iframe class="youtube-player" src="https://www.youtube.com/embed/zjAO7nhO3EY" title="BOB LOGISTICS 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
   </section>
 
-  <!-- OMG -->
-  <section class="slide" data-chapter="windup" aria-label="OMG: Oh My Gravity">
-    <div class="frame">
-      <div class="slide-inner">
-        <div class="detail">
-          <div class="detail-copy">
-            <div class="sec"><b>04</b><i></i>Released & Public · WINDUP</div>
-            <span class="pill">Coming · Steam · 2027 하반기</span>
-            <h2 class="game-name silver">OMG</h2>
-            <div class="game-sub">Oh My Gravity · Online Co-op Physics Puzzle</div>
-            <div class="tagline">쓰레기도, 동료도, 당신도 끌려간다</div>
-            <p class="desc">우주 청소부 면허 시험에 합격하려면 3~4인이 한 조가 되어야 합니다. 중력탄으로 바닥, 벽, 천장 어디에든 중력장을 만들어 쓰레기가 흘러갈 길을 설계하세요. 단, 중력장은 쓰레기만 골라 당기지 않습니다.</p>
-            <div class="spec">
-              <div><span>LAUNCH</span><b>2027 하반기</b></div>
-              <div><span>PLATFORM</span><b>Steam · PC</b></div>
-              <div><span>PLAYERS</span><b>3~4인 온라인 협동</b></div>
-              <div><span>ENGINE</span><b>Unreal Engine 5</b></div>
-            </div>
-          </div>
-          <div class="media">
-            <div class="shot main"><img src="assets/omg/omg-key.jpg" alt="OMG: Oh My Gravity 키아트"></div>
-            <div class="shot"><img src="assets/omg/omg-ss1.jpg" alt="동료와 함께 중력 장비를 쓰는 장면"></div>
-            <div class="shot"><img src="assets/omg/omg-ss5.jpg" alt="중력장에 끌려가는 쓰레기"></div>
-          </div>
-        </div>
-        <span class="page-no"></span>
-      </div>
-    </div>
-  </section>
-
-  <section class="slide" data-chapter="windup" data-media aria-label="OMG 영상">
-    <div class="frame"><iframe class="youtube-player" src="https://www.youtube.com/embed/SCreNRjhbbI" title="OMG: Oh My Gravity 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
-  </section>
-
-  <!-- 07 · KEY DEPARTMENT -->
+  <!-- KEY DEPARTMENT -->
   <section class="slide" data-chapter="studios" aria-label="KEY DEPARTMENT">
     <div class="frame">
       <div class="slide-inner">
         <div class="detail">
           <div class="detail-copy">
-            <div class="sec"><b>05</b><i></i>2027 Lineup · WINDUP</div>
-            <span class="pill">Coming · Steam · 2027 상반기</span>
+            <div class="sec">2027 신작 · WINDUP</div>
+            <span class="pill">2027 상반기 Steam 출시 예정</span>
             <h2 class="game-name silver">KEY DEPARTMENT</h2>
-            <div class="game-sub">Simulation × Escape-room Adventure</div>
+            <div class="game-sub">3D 시뮬레이션</div>
             <div class="tagline">국가가 허락한 열쇠만 깎는다</div>
-            <p class="desc">Papers, Please에서 영감을 받은 1인칭 열쇠 복제 시뮬레이션에 방탈출 어드벤처를 더했습니다. 7구역의 공인 열쇠공이 되어 주문을 확인하고, 손으로 열쇠를 깎고, 작업장 뒤의 봉인된 방을 엽니다.</p>
+            <p class="desc">Papers, Please에서 영감을 받은 1인칭 3D 열쇠 복제 시뮬레이션에 방탈출 어드벤처를 더했습니다. 7구역의 공인 열쇠공이 되어 주문을 확인하고, 손으로 열쇠를 깎고, 작업장 뒤의 봉인된 방을 엽니다.</p>
             <div class="spec">
-              <div><span>LAUNCH</span><b>2027 상반기</b></div>
-              <div><span>PLATFORM</span><b>Steam · $9.99</b></div>
-              <div><span>ENGINE</span><b>Unity 6 URP</b></div>
-              <div><span>LANGUAGES</span><b>12개 언어 동시 출시</b></div>
+              <div><span>출시</span><b>2027 상반기</b></div>
+              <div><span>플랫폼</span><b>Steam · $9.99</b></div>
+              <div><span>엔진</span><b>Unity 6 URP</b></div>
+              <div><span>언어</span><b>12개 언어 동시 출시</b></div>
             </div>
           </div>
           <div class="media">
@@ -552,17 +568,17 @@
       <div class="slide-inner">
         <div class="detail">
           <div class="detail-copy">
-            <div class="sec"><b>05</b><i></i>2027 Lineup · WINDUP</div>
-            <span class="pill">Coming · Steam · 2027 상반기</span>
+            <div class="sec">2027 신작 · WINDUP</div>
+            <span class="pill">2027 상반기 Steam 출시 예정</span>
             <h2 class="game-name silver">PALETTIA</h2>
-            <div class="game-sub">Painting Adventure</div>
+            <div class="game-sub">그림 어드벤처</div>
             <div class="tagline">당신의 색으로 채워가는 작은 섬</div>
             <p class="desc">하얀 종이와 연필선만 남은 섬. 액자 앞에 앉아 풍경을 칠하면 그 색이 실제 나무와 집, 풀밭에 입혀지고, 완성한 자리부터 섬이 색을 되찾습니다.</p>
             <div class="spec">
-              <div><span>LAUNCH</span><b>2027 상반기</b></div>
-              <div><span>CONTENT</span><b>6개 지역 · 24개 프레임</b></div>
-              <div><span>GENRE</span><b>그림 · 어드벤처</b></div>
-              <div><span>ENGINE</span><b>Unreal Engine 5</b></div>
+              <div><span>출시</span><b>2027 상반기</b></div>
+              <div><span>분량</span><b>6개 지역 · 24개 프레임</b></div>
+              <div><span>장르</span><b>그림 · 어드벤처</b></div>
+              <div><span>엔진</span><b>Unreal Engine 5</b></div>
             </div>
           </div>
           <div class="media">
@@ -580,11 +596,45 @@
     <div class="frame"><iframe class="youtube-player" src="https://www.youtube.com/embed/2mGAF3gXFSU" title="PALETTIA 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
   </section>
 
-  <!-- 10 · BITPICK -->
+  <!-- OMG -->
+  <section class="slide" data-chapter="studios" aria-label="OMG: Oh My Gravity">
+    <div class="frame">
+      <div class="slide-inner">
+        <div class="detail">
+          <div class="detail-copy">
+            <div class="sec">2027 신작 · WINDUP</div>
+            <span class="pill">2027 4분기 Steam 출시 예정</span>
+            <h2 class="game-name silver">OMG</h2>
+            <div class="game-sub">Oh My Gravity · 온라인 협동 물리 퍼즐</div>
+            <div class="tagline">쓰레기도, 동료도, 당신도 끌려간다</div>
+            <p class="desc">우주 청소부 면허 시험에 합격하려면 3~4인이 한 조가 되어야 합니다. 중력탄으로 바닥, 벽, 천장 어디에든 중력장을 만들어 쓰레기가 흘러갈 길을 설계하세요. 단, 중력장은 쓰레기만 골라 당기지 않습니다.</p>
+            <div class="spec">
+              <div><span>출시</span><b>2027 4분기</b></div>
+              <div><span>플랫폼</span><b>Steam · PC</b></div>
+              <div><span>인원</span><b>3~4인 온라인 협동</b></div>
+              <div><span>엔진</span><b>Unreal Engine 5</b></div>
+            </div>
+          </div>
+          <div class="media">
+            <div class="shot main"><img src="assets/omg/omg-key.jpg" alt="OMG: Oh My Gravity 키아트"></div>
+            <div class="shot"><img src="assets/omg/omg-ss1.jpg" alt="동료와 함께 중력 장비를 쓰는 장면"></div>
+            <div class="shot"><img src="assets/omg/omg-ss5.jpg" alt="중력장에 끌려가는 쓰레기"></div>
+          </div>
+        </div>
+        <span class="page-no"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="studios" data-media aria-label="OMG 영상">
+    <div class="frame"><iframe class="youtube-player" src="https://www.youtube.com/embed/SCreNRjhbbI" title="OMG: Oh My Gravity 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+  </section>
+
+  <!-- BITPICK -->
   <section class="slide" data-chapter="studios" aria-label="BITPICK 소개">
     <div class="frame bp">
       <div class="slide-inner">
-        <div class="bp-sec"><b>05</b><i></i>0B0101<span>BRAND · bitpickgames.com</span></div>
+        <div class="bp-sec"><b>BRAND</b><i></i><span>bitpickgames.com</span></div>
         <div class="bp-hero">
           <div>
             <div class="bp-bits" aria-hidden="true"><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span class="on">1</span></div>
@@ -613,7 +663,7 @@
           <article class="bp-game">
             <div class="bp-game-top"><span>GAME 0b010</span><b>2027 상반기</b></div>
             <img src="assets/bitpick/festisle-key.jpg" alt="FESTISLE 키아트">
-            <div class="bp-game-body"><h4>FESTISLE</h4><p>작은 섬에 노점과 축제를 짓는다</p><div class="bp-chips"><span>DIORAMA</span><span>BUILDER</span><span>PUZZLE</span></div></div>
+            <div class="bp-game-body"><h4>FESTISLE</h4><p>작은 섬에 노점과 축제를 짓는다</p><div class="bp-chips"><span>3D SIMULATION</span><span>BUILDER</span></div></div>
           </article>
         </div>
         <span class="page-no"></span>
@@ -621,19 +671,19 @@
     </div>
   </section>
 
-  <!-- 11 · PAN, PLEASE! -->
+  <!-- PAN, PLEASE! -->
   <section class="slide" data-chapter="studios" aria-label="PAN, PLEASE!">
     <div class="frame bp">
       <div class="slide-inner">
         <div class="detail">
           <div class="detail-copy">
-            <div class="bp-sec"><b>05</b><i></i>GAME 0b001<span>BITPICK · 01</span></div>
-            <span class="bp-chip"><i></i>COMING · STEAM · 2027 상반기</span>
+            <div class="bp-sec"><b>BITPICK</b><i></i><span>GAME 0b001</span></div>
+            <span class="bp-chip"><i></i>2027 상반기 Steam 출시 예정</span>
             <h2 class="bp-name">PAN, PLEASE!</h2>
             <div class="bp-genre">// RHYTHM · COOKING</div>
             <div class="bp-tagline">박자에 맞춰 집고, 굽고, <em>내놓는다.</em></div>
             <p class="desc">컨베이어에서 재료를 집고, 비트마다 타오르는 화구로 굽고, 주문한 굽기에 딱 맞춰 내놓는 리듬 요리 게임. 낡은 가게에서 시작해 심사를 통과할 때마다 더 큰 주방으로 옮겨 가 그랜드 홀까지 오릅니다.</p>
-            <div class="spec"><div><span>LAUNCH</span><b>2027 상반기</b></div><div><span>STATUS</span><b>Steam 데모 공개</b></div><div><span>GENRE</span><b>리듬 · 요리</b></div><div><span>ENGINE</span><b>Godot 4</b></div></div>
+            <div class="spec"><div><span>출시</span><b>2027 상반기</b></div><div><span>진행 상황</span><b>Steam 데모 공개</b></div><div><span>장르</span><b>리듬 · 요리</b></div><div><span>엔진</span><b>Godot 4</b></div></div>
           </div>
           <div class="media bp-media"><div class="shot main"><img src="assets/bitpick/panplease-key.jpg" alt="PAN, PLEASE! 키아트"></div><div class="shot"><img src="assets/bitpick/panplease-ss1.jpg" alt="골든 타임 플레이 화면"></div><div class="shot"><img src="assets/bitpick/panplease-ss2.jpg" alt="팬 세 개를 쓰는 주방 플레이 화면"></div></div>
         </div>
@@ -646,19 +696,19 @@
     <div class="frame"><iframe class="youtube-player" src="https://www.youtube.com/embed/24gQ3UxWS3E" title="PAN, PLEASE! 홍보 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
   </section>
 
-  <!-- 12 · FESTISLE -->
+  <!-- FESTISLE -->
   <section class="slide" data-chapter="studios" aria-label="FESTISLE">
     <div class="frame bp">
       <div class="slide-inner">
         <div class="detail">
           <div class="detail-copy">
-            <div class="bp-sec"><b>05</b><i></i>GAME 0b010<span>BITPICK · 02</span></div>
-            <span class="bp-chip"><i></i>COMING · STEAM · 2027 상반기</span>
+            <div class="bp-sec"><b>BITPICK</b><i></i><span>GAME 0b010</span></div>
+            <span class="bp-chip"><i></i>2027 상반기 Steam 출시 예정</span>
             <h2 class="bp-name">FESTISLE</h2>
-            <div class="bp-genre">// COZY · DIORAMA · BUILDER</div>
+            <div class="bp-genre">// 3D SIMULATION</div>
             <div class="bp-tagline">작은 섬에 노점과 <em>축제를 짓는다.</em></div>
-            <p class="desc">직접 칠한 섬 위에 노점을 세우고 밤의 축제를 여는 아늑한 픽셀 디오라마 건설 퍼즐. 축제의 섬 8곳을 돌며 50일 동안 섬을 키우고, 축제에 필요한 것을 짓습니다.</p>
-            <div class="spec"><div><span>LAUNCH</span><b>2027 상반기</b></div><div><span>CONTENT</span><b>축제 섬 8곳 · 50일</b></div><div><span>GENRE</span><b>건설 · 퍼즐</b></div><div><span>ENGINE</span><b>Godot 4</b></div></div>
+            <p class="desc">직접 칠한 섬 위에 노점을 세우고 밤의 축제를 여는 아늑한 3D 시뮬레이션. 축제의 섬 8곳을 돌며 50일 동안 섬을 키우고, 축제에 필요한 것을 짓습니다.</p>
+            <div class="spec"><div><span>출시</span><b>2027 상반기</b></div><div><span>분량</span><b>축제 섬 8곳 · 50일</b></div><div><span>장르</span><b>3D 시뮬레이션</b></div><div><span>엔진</span><b>Godot 4</b></div></div>
           </div>
           <div class="media bp-media alt"><div class="shot main"><img src="assets/bitpick/festisle-key.jpg" alt="FESTISLE 키아트"></div><div class="shot"><img src="assets/bitpick/festisle-ss1.jpg" alt="야시장 축제 장면"></div><div class="shot"><img src="assets/bitpick/festisle-ss2.jpg" alt="벚꽃 축제 장면"></div></div>
         </div>
@@ -671,12 +721,34 @@
     <div class="frame"><iframe class="youtube-player" src="https://www.youtube.com/embed/3Vd0lFqGbqk" title="FESTISLE 트레일러" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
   </section>
 
-  <!-- 16 · history -->
+  <!-- SEED -->
+  <section class="slide" data-chapter="studios" aria-label="SEED">
+    <div class="frame seed">
+      <div class="slide-inner">
+        <div class="seed-stage"><i aria-hidden="true">SEED</i><img src="assets/windup/seed-cast.webp" alt="한쪽 무릎을 꿇고 로봇을 바라보는 미라와, 미라를 올려다보는 로봇 007"></div>
+        <div class="seed-copy">
+          <div class="sec">2027 신작 · WINDUP</div>
+          <p class="seed-tier">SEED, A~AAA 어드벤처 게임</p>
+          <h2>나를 잊은<br>로봇 친구를<br>되찾는 이야기</h2>
+          <p class="desc">신입 씨앗 배달부 미라는 폐기를 앞둔 느린 로봇 007과 짝이 되어 네 행성을 돕니다. 하지만 임무가 끝나면 로봇의 기억은 지워집니다.</p>
+          <div class="spec">
+            <div><span>출시</span><b>2027 3분기</b></div>
+            <div><span>장르</span><b>액션 어드벤처</b></div>
+            <div><span>플레이</span><b>혼자서 즐기는 2인 협동</b></div>
+            <div><span>목표 분량</span><b>9시간 30분</b></div>
+          </div>
+        </div>
+        <span class="page-no"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- history -->
   <section class="slide" data-chapter="growth" aria-label="2026 주요 연혁">
     <div class="frame">
       <div class="slide-inner">
-        <div class="sec"><b>06</b><i></i>History</div>
-        <h2 class="title">2026년 주요 연혁</h2>
+        <div class="sec">연혁</div>
+        <h2 class="title">2026년, 창업 첫해에 출시와 수상까지</h2>
         <div class="timeline">
           <div class="tl-item up" style="grid-column:1"><time>2026.04</time><b>WINDUP 창업</b><small>사업자등록</small></div>
           <div class="tl-item down" style="grid-column:2"><time>2026.06</time><b>데브캠프 1단계 선정</b><span class="amt">지원금<strong class="silver">1,000만 원</strong></span><small>한국콘텐츠진흥원</small></div>
@@ -694,48 +766,56 @@
     </div>
   </section>
 
-  <!-- 17 · results -->
+  <!-- results -->
   <section class="slide" data-chapter="growth" aria-label="주요 성과">
     <div class="frame">
       <div class="slide-inner">
-        <div class="sec"><b>07</b><i></i>Results</div>
-        <h2 class="title">주요 성과</h2>
+        <div class="sec">성과</div>
+        <h2 class="title">매출, 지원금, 수상으로 확인한 창업 첫해</h2>
         <div class="results">
-          <div class="result card"><div class="num silver">9,000<small>만 원</small></div><b>정부 지원사업, 한국콘텐츠진흥원</b><p>데브캠프 8,500만 원, AX 지원사업 500만 원</p></div>
-          <div class="result card"><div class="num silver">300<small>만 원</small></div><b>2026 미니게임 메이커스 챌린지 최우수상</b><p>한국콘텐츠진흥원</p></div>
-          <div class="result card"><div class="num silver">No.1<small>독창성</small></div><b>2026 인디게임 쇼케이스 독창성 만렙상</b><p>올해 지원사업 참여작 1,461개 중 독창성 점수 1위</p></div>
-          <div class="result card"><div class="num silver">$40,000+</div><b>BOB LOGISTICS 출시 한 달 매출</b><p>8,000장+ 판매, 해외 매출 100%</p></div>
+          <div class="result-main">
+            <div class="shot"><img src="assets/windup/bob-key.jpg" alt="BOB LOGISTICS 키아트"></div>
+            <div class="num silver">$40,000+</div>
+            <b>BOB LOGISTICS 출시 한 달 매출</b>
+            <p>8,000장+ 판매, 해외 매출 100%, Steam 평가 매우 긍정적</p>
+          </div>
+          <ul class="result-list">
+            <li><div class="num silver">9,000<small>만 원</small></div><div><b>한국콘텐츠진흥원 지원사업 선정</b><p>데브캠프 8,500만 원, AX 지원사업 500만 원</p></div></li>
+            <li><div class="num silver">1<small>위</small></div><div><b>2026 인디게임 쇼케이스 독창성 만렙상</b><p>올해 지원사업 참여작 1,461개 중 독창성 점수 1위</p></div></li>
+            <li><div class="num silver">300<small>만 원</small></div><div><b>2026 미니게임 메이커스 챌린지 최우수상</b><p>한국콘텐츠진흥원 상금</p></div></li>
+          </ul>
         </div>
         <span class="page-no"></span>
       </div>
     </div>
   </section>
 
-  <!-- 18 · roadmap -->
+  <!-- roadmap -->
   <section class="slide" data-chapter="growth" aria-label="2027 출시 로드맵">
     <div class="frame">
       <div class="slide-inner">
-        <div class="sec"><b>08</b><i></i>2027 Plan</div>
-        <h2 class="title">2027년 출시 로드맵</h2>
-        <div class="roadmap halves" role="table" aria-label="2027 출시 일정">
-          <div class="rm-row rm-head"><div class="rm-label">STUDIO / TITLE</div><div class="rm-track"><span style="grid-column:1/7">2027 상반기 · H1</span><span style="grid-column:7/13">2027 하반기 · H2</span></div></div>
-          <div class="rm-row group-start"><div class="rm-label"><span>WINDUP</span><b>KEY DEPARTMENT</b></div><div class="rm-track"><span class="ev go" style="grid-column:1/7">상반기 출시 · Steam</span></div></div>
-          <div class="rm-row"><div class="rm-label"><span>WINDUP</span><b>PALETTIA</b></div><div class="rm-track"><span class="ev go" style="grid-column:1/7">상반기 출시 · Steam</span></div></div>
-          <div class="rm-row"><div class="rm-label"><span>WINDUP</span><b>OMG: OH MY GRAVITY</b></div><div class="rm-track"><span class="ev go" style="grid-column:7/13">하반기 출시 · Steam</span></div></div>
-          <div class="rm-row group-start"><div class="rm-label"><span>BITPICK</span><b>PAN, PLEASE!</b></div><div class="rm-track"><span class="ev go" style="grid-column:1/7">상반기 출시 · Steam</span></div></div>
-          <div class="rm-row"><div class="rm-label"><span>BITPICK</span><b>FESTISLE</b></div><div class="rm-track"><span class="ev go" style="grid-column:1/7">상반기 출시 · Steam</span></div></div>
+        <div class="sec">2027 계획</div>
+        <h2 class="title">2027년, 신작 6종을 출시합니다</h2>
+        <div class="roadmap quarters" aria-label="2027 출시 일정">
+          <div class="rm-row rm-head"><div class="rm-label">타이틀</div><div class="rm-track"><span style="grid-column:1/4">1분기</span><span style="grid-column:4/7">2분기</span><span style="grid-column:7/10">3분기</span><span style="grid-column:10/13">4분기</span></div></div>
+          <div class="rm-row"><div class="rm-label"><b>KEY DEPARTMENT</b><span>WINDUP</span></div><div class="rm-track"><span class="ev go" style="grid-column:1/7">상반기<em> 출시</em></span></div></div>
+          <div class="rm-row"><div class="rm-label"><b>PALETTIA</b><span>WINDUP</span></div><div class="rm-track"><span class="ev go" style="grid-column:1/7">상반기<em> 출시</em></span></div></div>
+          <div class="rm-row"><div class="rm-label"><b>PAN, PLEASE!</b><span>BITPICK</span></div><div class="rm-track"><span class="ev go lime" style="grid-column:1/7">상반기<em> 출시</em></span></div></div>
+          <div class="rm-row"><div class="rm-label"><b>FESTISLE</b><span>BITPICK</span></div><div class="rm-track"><span class="ev go lime" style="grid-column:1/7">상반기<em> 출시</em></span></div></div>
+          <div class="rm-row"><div class="rm-label"><b>SEED</b><span>WINDUP</span></div><div class="rm-track"><span class="ev go" style="grid-column:7/10">3분기<em> 출시</em></span></div></div>
+          <div class="rm-row"><div class="rm-label"><b>OMG: OH MY GRAVITY</b><span>WINDUP</span></div><div class="rm-track"><span class="ev go" style="grid-column:10/13">4분기<em> 출시</em></span></div></div>
         </div>
         <div class="plan-cards">
-          <div class="plan-card card"><span>WINDUP</span><b>신작 3종 출시</b><p>상반기 KEY DEPARTMENT · PALETTIA, 하반기 OMG</p></div>
-          <div class="plan-card card"><span>BITPICK</span><b>신작 2종 출시</b><p>2027 상반기 · PAN, PLEASE! · FESTISLE</p></div>
-          <div class="plan-card card"><span>FUNDING</span><b>초기창업패키지 지원</b><p>2027년 정부 창업지원사업</p></div>
+          <div class="plan-card card"><span>WINDUP</span><b>신작 4종 출시</b><p>KEY DEPARTMENT, PALETTIA, SEED, OMG</p></div>
+          <div class="plan-card card"><span>BITPICK</span><b>신작 2종 출시</b><p>PAN, PLEASE!, FESTISLE</p></div>
+          <div class="plan-card card"><span>자금</span><b>초기창업패키지 지원</b><p>2027년 정부 창업지원사업</p></div>
         </div>
         <span class="page-no"></span>
       </div>
     </div>
   </section>
 
-  <!-- 19 · closing -->
+  <!-- closing -->
   <section class="slide" data-chapter="growth" aria-label="마무리">
     <div class="frame grid-bg bare">
       <div class="slide-inner">
@@ -753,7 +833,7 @@
       var slides = Array.prototype.slice.call(document.querySelectorAll(".slide"));
       var nav = document.querySelector(".deck-nav");
       var chapterOrder = ["company", "windup", "studios", "growth"];
-      var chapterLabels = { company: "01 회사", windup: "02 출시 · 공개 타이틀", studios: "03 2027 라인업", growth: "04 연혁 · 성과 · 계획" };
+      var chapterLabels = { company: "회사 · 라인업", windup: "출시작", studios: "2027 신작", growth: "연혁 · 성과 · 계획" };
       var chapterGroups = [];
       var chapterButtons = [];
       var ticking = false;
