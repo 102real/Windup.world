@@ -7,6 +7,7 @@
 | BOB LOGISTICS | `zjAO7nhO3EY` |
 | KEY DEPARTMENT 트레일러 | `rj4APaA5Ugo` |
 | PAN, PLEASE! | `24gQ3UxWS3E` |
+| FESTISLE 트레일러 | `3Vd0lFqGbqk` |
 | PALETTIA | `2mGAF3gXFSU` |
 | OMG: Oh My Gravity | `SCreNRjhbbI` |
 
