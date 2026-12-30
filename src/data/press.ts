@@ -64,7 +64,7 @@ export const pressGames: PressGame[] = [
     studio: studios.bitpick,
     tone: 'orange',
     genre: { ko: '리듬 · 요리', en: 'Rhythm, cooking' },
-    release: { ko: '2027.02.17 예정', en: 'Feb 17, 2027' },
+    release: { ko: '2027 상반기 예정', en: 'First half of 2027' },
     tagline: { ko: '박자에 맞춰 집고, 굽고, 내놓는다', en: 'Grab, sizzle and serve on the beat' },
     steamUrl: 'https://store.steampowered.com/app/5375350/Pan_Please/',
     trailerId: '24gQ3UxWS3E',
