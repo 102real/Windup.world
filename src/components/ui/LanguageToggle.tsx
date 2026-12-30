@@ -8,12 +8,12 @@ const languages = [
     { code: 'en' as const, label: 'EN' }
 ];
 
-export default function LanguageToggle() {
+export default function LanguageToggle({ englishFirst = false }: { englishFirst?: boolean }) {
     const { language, setLanguage } = useLanguage();
 
     return (
         <div className="relative flex items-center rounded-full border border-border-subtle bg-white/[0.03] p-0.5">
-            {languages.map((lang) => {
+            {(englishFirst ? [...languages].reverse() : languages).map((lang) => {
                 const isActive = language === lang.code;
                 return (
                     <button
